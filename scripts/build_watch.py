@@ -274,6 +274,7 @@ def chrome(show: dict, *, title: str, description: str, path: str, body: str, mo
 {body}
 </main>
 {foot}
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script>
 <script src="/lang.js" async></script>
 <script type="module" src="/js/watch/{module}.js"></script>
 </body>
@@ -496,6 +497,8 @@ def build_embed(season: dict, listed: list[dict], ep: dict) -> str:
     # the embed keeps the chrome minimal: strip header/footer but keep lang.js and the values line in a tooltip-free footer
     page = re.sub(r'<header class="w-top wrap">.*?</header>\n', "", page, flags=re.S)
     page = re.sub(r'<footer class="w-foot wrap">.*?</footer>\n', "", page, flags=re.S)
+    # EMBED LAW (frames v0.1.4): an embed lives inside another page's iframe — it never mounts its own frame
+    page = re.sub(r'<script src="https://frames\.opensourceorchestra\.org/frames\.js"[^>]*></script>\n', "", page)
     return page
 
 
