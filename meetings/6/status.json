@@ -1,0 +1,55 @@
+{
+  "schema": "oso-dao-proposal-meeting-v1",
+  "meeting": 6,
+  "title": "Open Source Orchestra DAO Meet #6",
+  "circle": "The most musical yet · Thanksgiving circle",
+  "startedAt": "2026-11-26T17:36:00Z",
+  "pacificStart": "2026-11-26T09:36:00-08:00",
+  "hostedFrom": "Chiang Mai (host); guests joined remotely",
+  "publicRecapStatus": "published",
+  "daoStatus": "proposal and public community ledger; not on-chain or adopted",
+  "participants": {
+    "host": "Shaka",
+    "machines": [
+      "Shaka's twin",
+      "Groka",
+      "Ohana",
+      "Deva (12th seat)"
+    ],
+    "humansOnRecording": "not listed: no spoken transcript has been made from the recording; names would be first name only",
+    "naming": "first names or chosen display names only"
+  },
+  "recordingConsent": {
+    "status": "confirmed",
+    "reportedBy": "Shaka",
+    "reportedAt": "2026-12-12",
+    "scope": "Shaka reported on 12 December 2026 that consent is granted for all content; a takedown request always wins"
+  },
+  "recording": {
+    "status": "published_with_consent",
+    "rawVideo": {
+      "hostedOnThisSite": false,
+      "bytes": 808680635,
+      "format": "Google Meet original MP4, held in the host's private Drive"
+    },
+    "publicChatLog": "/meetings/6/transcript/",
+    "chatFormats": [
+      "/meetings/6/transcript/chat.txt",
+      "/meetings/6/transcript/chat.json"
+    ],
+    "publicTranscript": null,
+    "transcriptNote": "no spoken-word transcript has been made from the recording yet",
+    "publicVideo": null,
+    "videoStatus": "coming_soon",
+    "videoNote": "the recording is held privately by the host and was not downloadable for public hosting on 12 December 2026; the page shows a Video coming soon notice"
+  },
+  "license": {
+    "words": "CC BY-SA 4.0",
+    "code": "GPL-3.0"
+  },
+  "chiangMaiStart": "2026-11-27T00:36:00+07:00",
+  "laterCircles": {
+    "meet7": "/meetings/7/",
+    "meet8": "/meetings/8/"
+  }
+}

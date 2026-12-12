@@ -162,7 +162,7 @@ require(archive['recordingConsent']['status'] == 'confirmed', 'Meeting #1 record
 require(archive['recordingConsent']['reportedAt'] == '2026-11-13T05:21:00Z', 'recording consent correction must retain its exact date')
 require('broadcast and shared everywhere' in archive['recordingConsent']['scope'], 'full recording broadcast/sharing scope must be explicit')
 require('raw originals are not hosted' in archive['mediaAttachment'], 'archive must say the raw originals are not hosted')
-require(len(archive['items']) == 3 and [i['channel'] for i in archive['items']] == [1, 2, 3], 'archive must list exactly the three consented films as channels 1–3')
+require(len(archive['items']) == 6 and [i['channel'] for i in archive['items']] == [1, 2, 3, 4, 5, 6], 'archive must list every consented theater film: channels 1–6 (weekly call #2 and Meetings #1–#5)')
 require(all(i['status'] == 'published_with_consent' for i in archive['items']), 'every archive film must be published with consent')
 require(archive['meetings']['1']['status'] == 'published_with_consent' and archive['meetings']['1']['transcript'] == '/meetings/1/transcript/', 'archive must list Meeting #1 as published with consent')
 require(archive['meetings']['2']['status'] == 'published_with_consent' and archive['meetings']['2']['transcript'] == '/meetings/2/transcript/', 'archive must list Meeting #2 as published with consent')
@@ -187,7 +187,7 @@ for rel in ['meetings/1/transcript/index.html', 'meetings/1/transcript/transcrip
         if re.search(r'\bDAO\b.{0,40}\b(?:approved|adopted|deployed|launched|live|on-chain)\b|\b(?:approved|adopted|deployed|launched)\s+(?:the\s+)?DAO\b', sentence, re.I):
             require(re.search(r'\b(?:not|never|no|neither|nor|remains?|proposal)\b', sentence, re.I), f'invented DAO adoption claim in {rel}: {sentence[:120]}')
 channels = load('data/channels.json')
-require(len(channels['channels']) == 6, 'theater must have six channels')
+require(len(channels['channels']) == 9, 'theater must have nine channels (6 consented films + deck + 2 YouTube)')
 m2_status = load('meetings/2/status.json')
 for ch in channels['channels']:
     if ch['kind'] == 'video':
