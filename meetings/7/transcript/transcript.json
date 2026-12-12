@@ -15,7 +15,7 @@
   "transcription": "machine transcription of the live meeting by Groka's meeting transcript (Shaka's AI agent); media was not uploaded to a separate service; wording may be imperfect",
   "speakerLabels": "display names with surnames removed; Groka is an AI agent",
   "redactions": "surnames removed; private meeting links removed",
-  "timeNote": "times are Chiang Mai (UTC+7); offsetSeconds are measured from 12:35:43 PM Chiang Mai and are approximate",
+  "timeNote": "times are Chiang Mai (UTC+7); offsetSeconds are seconds into the film, which begins about 12:59 PM Chiang Mai (null = before the recording began); alignment is approximate, within a few seconds",
   "license": "CC BY-SA 4.0",
   "lineCount": 558,
   "wordCount": 2671,
@@ -23,7 +23,7 @@
     {
       "n": 1,
       "chiangMai": "12:35:54 PM",
-      "offsetSeconds": 11.3,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -32,7 +32,7 @@
     {
       "n": 2,
       "chiangMai": "12:35:56 PM",
-      "offsetSeconds": 12.7,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -41,7 +41,7 @@
     {
       "n": 3,
       "chiangMai": "12:36:01 PM",
-      "offsetSeconds": 17.9,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -50,7 +50,7 @@
     {
       "n": 4,
       "chiangMai": "12:36:02 PM",
-      "offsetSeconds": 19.0,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -59,7 +59,7 @@
     {
       "n": 5,
       "chiangMai": "12:36:05 PM",
-      "offsetSeconds": 22.3,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -68,7 +68,7 @@
     {
       "n": 6,
       "chiangMai": "12:36:10 PM",
-      "offsetSeconds": 27.6,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -77,7 +77,7 @@
     {
       "n": 7,
       "chiangMai": "12:36:13 PM",
-      "offsetSeconds": 29.6,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -86,7 +86,7 @@
     {
       "n": 8,
       "chiangMai": "12:36:16 PM",
-      "offsetSeconds": 32.7,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -95,7 +95,7 @@
     {
       "n": 9,
       "chiangMai": "12:36:20 PM",
-      "offsetSeconds": 37.0,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -104,7 +104,7 @@
     {
       "n": 10,
       "chiangMai": "12:36:22 PM",
-      "offsetSeconds": 39.3,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -113,7 +113,7 @@
     {
       "n": 11,
       "chiangMai": "12:36:27 PM",
-      "offsetSeconds": 43.6,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -122,7 +122,7 @@
     {
       "n": 12,
       "chiangMai": "12:39:35 PM",
-      "offsetSeconds": 231.8,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -131,7 +131,7 @@
     {
       "n": 13,
       "chiangMai": "12:39:37 PM",
-      "offsetSeconds": 234.1,
+      "offsetSeconds": null,
       "speaker": "Groka",
       "kind": "agent",
       "via": "text chat",
@@ -140,7 +140,7 @@
     {
       "n": 14,
       "chiangMai": "12:39:41 PM",
-      "offsetSeconds": 238.1,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -149,7 +149,7 @@
     {
       "n": 15,
       "chiangMai": "12:42:45 PM",
-      "offsetSeconds": 422.5,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -158,7 +158,7 @@
     {
       "n": 16,
       "chiangMai": "12:47:33 PM",
-      "offsetSeconds": 710.1,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -167,7 +167,7 @@
     {
       "n": 17,
       "chiangMai": "12:47:34 PM",
-      "offsetSeconds": 711.5,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -176,7 +176,7 @@
     {
       "n": 18,
       "chiangMai": "12:47:34 PM",
-      "offsetSeconds": 711.5,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -185,7 +185,7 @@
     {
       "n": 19,
       "chiangMai": "12:47:37 PM",
-      "offsetSeconds": 713.8,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -194,7 +194,7 @@
     {
       "n": 20,
       "chiangMai": "12:47:40 PM",
-      "offsetSeconds": 717.1,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -203,7 +203,7 @@
     {
       "n": 21,
       "chiangMai": "12:47:44 PM",
-      "offsetSeconds": 721.5,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -212,7 +212,7 @@
     {
       "n": 22,
       "chiangMai": "12:47:47 PM",
-      "offsetSeconds": 724.5,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -221,7 +221,7 @@
     {
       "n": 23,
       "chiangMai": "12:48:06 PM",
-      "offsetSeconds": 742.8,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -230,7 +230,7 @@
     {
       "n": 24,
       "chiangMai": "12:50:40 PM",
-      "offsetSeconds": 897.2,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -239,7 +239,7 @@
     {
       "n": 25,
       "chiangMai": "12:57:59 PM",
-      "offsetSeconds": 1336.1,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -248,7 +248,7 @@
     {
       "n": 26,
       "chiangMai": "12:58:03 PM",
-      "offsetSeconds": 1340.1,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -257,7 +257,7 @@
     {
       "n": 27,
       "chiangMai": "12:58:22 PM",
-      "offsetSeconds": 1359.4,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -266,7 +266,7 @@
     {
       "n": 28,
       "chiangMai": "12:58:32 PM",
-      "offsetSeconds": 1369.5,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -275,7 +275,7 @@
     {
       "n": 29,
       "chiangMai": "12:58:34 PM",
-      "offsetSeconds": 1370.9,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -284,7 +284,7 @@
     {
       "n": 30,
       "chiangMai": "12:58:36 PM",
-      "offsetSeconds": 1372.7,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -293,7 +293,7 @@
     {
       "n": 31,
       "chiangMai": "12:58:38 PM",
-      "offsetSeconds": 1374.7,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -302,7 +302,7 @@
     {
       "n": 32,
       "chiangMai": "12:58:39 PM",
-      "offsetSeconds": 1376.1,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -311,7 +311,7 @@
     {
       "n": 33,
       "chiangMai": "12:58:39 PM",
-      "offsetSeconds": 1376.2,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -320,7 +320,7 @@
     {
       "n": 34,
       "chiangMai": "12:58:41 PM",
-      "offsetSeconds": 1378.1,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -329,7 +329,7 @@
     {
       "n": 35,
       "chiangMai": "12:58:44 PM",
-      "offsetSeconds": 1381.5,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -338,7 +338,7 @@
     {
       "n": 36,
       "chiangMai": "12:58:45 PM",
-      "offsetSeconds": 1381.7,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -347,7 +347,7 @@
     {
       "n": 37,
       "chiangMai": "12:58:48 PM",
-      "offsetSeconds": 1385.2,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -356,7 +356,7 @@
     {
       "n": 38,
       "chiangMai": "12:58:49 PM",
-      "offsetSeconds": 1385.9,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -365,7 +365,7 @@
     {
       "n": 39,
       "chiangMai": "12:58:50 PM",
-      "offsetSeconds": 1386.7,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -374,7 +374,7 @@
     {
       "n": 40,
       "chiangMai": "12:58:53 PM",
-      "offsetSeconds": 1389.9,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -383,7 +383,7 @@
     {
       "n": 41,
       "chiangMai": "12:58:55 PM",
-      "offsetSeconds": 1392.2,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -392,7 +392,7 @@
     {
       "n": 42,
       "chiangMai": "12:58:57 PM",
-      "offsetSeconds": 1394.5,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -401,7 +401,7 @@
     {
       "n": 43,
       "chiangMai": "12:59:01 PM",
-      "offsetSeconds": 1397.9,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -410,7 +410,7 @@
     {
       "n": 44,
       "chiangMai": "12:59:03 PM",
-      "offsetSeconds": 1400.1,
+      "offsetSeconds": null,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -419,7 +419,7 @@
     {
       "n": 45,
       "chiangMai": "12:59:07 PM",
-      "offsetSeconds": 1403.9,
+      "offsetSeconds": null,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -428,7 +428,7 @@
     {
       "n": 46,
       "chiangMai": "12:59:21 PM",
-      "offsetSeconds": 1418.5,
+      "offsetSeconds": 6.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -437,7 +437,7 @@
     {
       "n": 47,
       "chiangMai": "12:59:26 PM",
-      "offsetSeconds": 1423.5,
+      "offsetSeconds": 11.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -446,7 +446,7 @@
     {
       "n": 48,
       "chiangMai": "12:59:31 PM",
-      "offsetSeconds": 1428.5,
+      "offsetSeconds": 16.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -455,7 +455,7 @@
     {
       "n": 49,
       "chiangMai": "12:59:36 PM",
-      "offsetSeconds": 1433.5,
+      "offsetSeconds": 21.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -464,7 +464,7 @@
     {
       "n": 50,
       "chiangMai": "12:59:38 PM",
-      "offsetSeconds": 1435.6,
+      "offsetSeconds": 23.5,
       "speaker": "Groka",
       "kind": "agent",
       "via": "text chat",
@@ -473,7 +473,7 @@
     {
       "n": 51,
       "chiangMai": "12:59:39 PM",
-      "offsetSeconds": 1436.5,
+      "offsetSeconds": 24.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -482,7 +482,7 @@
     {
       "n": 52,
       "chiangMai": "12:59:41 PM",
-      "offsetSeconds": 1438.5,
+      "offsetSeconds": 26.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -491,7 +491,7 @@
     {
       "n": 53,
       "chiangMai": "12:59:46 PM",
-      "offsetSeconds": 1443.2,
+      "offsetSeconds": 31.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -500,7 +500,7 @@
     {
       "n": 54,
       "chiangMai": "12:59:47 PM",
-      "offsetSeconds": 1443.7,
+      "offsetSeconds": 31.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -509,7 +509,7 @@
     {
       "n": 55,
       "chiangMai": "12:59:51 PM",
-      "offsetSeconds": 1448.5,
+      "offsetSeconds": 36.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -518,7 +518,7 @@
     {
       "n": 56,
       "chiangMai": "12:59:52 PM",
-      "offsetSeconds": 1449.3,
+      "offsetSeconds": 37.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -527,7 +527,7 @@
     {
       "n": 57,
       "chiangMai": "12:59:56 PM",
-      "offsetSeconds": 1453.5,
+      "offsetSeconds": 41.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -536,7 +536,7 @@
     {
       "n": 58,
       "chiangMai": "1:00:03 PM",
-      "offsetSeconds": 1459.9,
+      "offsetSeconds": 47.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -545,7 +545,7 @@
     {
       "n": 59,
       "chiangMai": "1:00:10 PM",
-      "offsetSeconds": 1467.5,
+      "offsetSeconds": 55.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -554,7 +554,7 @@
     {
       "n": 60,
       "chiangMai": "1:00:11 PM",
-      "offsetSeconds": 1468.1,
+      "offsetSeconds": 56.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -563,7 +563,7 @@
     {
       "n": 61,
       "chiangMai": "1:00:16 PM",
-      "offsetSeconds": 1472.7,
+      "offsetSeconds": 60.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -572,7 +572,7 @@
     {
       "n": 62,
       "chiangMai": "1:00:18 PM",
-      "offsetSeconds": 1474.7,
+      "offsetSeconds": 62.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -581,7 +581,7 @@
     {
       "n": 63,
       "chiangMai": "1:00:23 PM",
-      "offsetSeconds": 1480.2,
+      "offsetSeconds": 68.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -590,7 +590,7 @@
     {
       "n": 64,
       "chiangMai": "1:00:25 PM",
-      "offsetSeconds": 1482.2,
+      "offsetSeconds": 70.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -599,7 +599,7 @@
     {
       "n": 65,
       "chiangMai": "1:00:27 PM",
-      "offsetSeconds": 1484.4,
+      "offsetSeconds": 72.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -608,7 +608,7 @@
     {
       "n": 66,
       "chiangMai": "1:00:32 PM",
-      "offsetSeconds": 1489.4,
+      "offsetSeconds": 77.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -617,7 +617,7 @@
     {
       "n": 67,
       "chiangMai": "1:00:37 PM",
-      "offsetSeconds": 1493.7,
+      "offsetSeconds": 81.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -626,7 +626,7 @@
     {
       "n": 68,
       "chiangMai": "1:00:42 PM",
-      "offsetSeconds": 1499.1,
+      "offsetSeconds": 87.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -635,7 +635,7 @@
     {
       "n": 69,
       "chiangMai": "1:00:46 PM",
-      "offsetSeconds": 1503.4,
+      "offsetSeconds": 91.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -644,7 +644,7 @@
     {
       "n": 70,
       "chiangMai": "1:00:52 PM",
-      "offsetSeconds": 1509.0,
+      "offsetSeconds": 96.9,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -653,7 +653,7 @@
     {
       "n": 71,
       "chiangMai": "1:00:55 PM",
-      "offsetSeconds": 1511.7,
+      "offsetSeconds": 99.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -662,7 +662,7 @@
     {
       "n": 72,
       "chiangMai": "1:01:00 PM",
-      "offsetSeconds": 1516.7,
+      "offsetSeconds": 104.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -671,7 +671,7 @@
     {
       "n": 73,
       "chiangMai": "1:01:03 PM",
-      "offsetSeconds": 1519.7,
+      "offsetSeconds": 107.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -680,7 +680,7 @@
     {
       "n": 74,
       "chiangMai": "1:01:04 PM",
-      "offsetSeconds": 1521.4,
+      "offsetSeconds": 109.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -689,7 +689,7 @@
     {
       "n": 75,
       "chiangMai": "1:01:09 PM",
-      "offsetSeconds": 1526.1,
+      "offsetSeconds": 114.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -698,7 +698,7 @@
     {
       "n": 76,
       "chiangMai": "1:01:11 PM",
-      "offsetSeconds": 1528.4,
+      "offsetSeconds": 116.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -707,7 +707,7 @@
     {
       "n": 77,
       "chiangMai": "1:01:13 PM",
-      "offsetSeconds": 1529.9,
+      "offsetSeconds": 117.8,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -716,7 +716,7 @@
     {
       "n": 78,
       "chiangMai": "1:01:20 PM",
-      "offsetSeconds": 1537.6,
+      "offsetSeconds": 125.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -725,7 +725,7 @@
     {
       "n": 79,
       "chiangMai": "1:01:23 PM",
-      "offsetSeconds": 1539.7,
+      "offsetSeconds": 127.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -734,7 +734,7 @@
     {
       "n": 80,
       "chiangMai": "1:01:25 PM",
-      "offsetSeconds": 1541.7,
+      "offsetSeconds": 129.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -743,7 +743,7 @@
     {
       "n": 81,
       "chiangMai": "1:01:30 PM",
-      "offsetSeconds": 1546.7,
+      "offsetSeconds": 134.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -752,7 +752,7 @@
     {
       "n": 82,
       "chiangMai": "1:01:31 PM",
-      "offsetSeconds": 1548.4,
+      "offsetSeconds": 136.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -761,7 +761,7 @@
     {
       "n": 83,
       "chiangMai": "1:01:33 PM",
-      "offsetSeconds": 1549.7,
+      "offsetSeconds": 137.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -770,7 +770,7 @@
     {
       "n": 84,
       "chiangMai": "1:01:34 PM",
-      "offsetSeconds": 1551.1,
+      "offsetSeconds": 138.9,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -779,7 +779,7 @@
     {
       "n": 85,
       "chiangMai": "1:01:37 PM",
-      "offsetSeconds": 1553.7,
+      "offsetSeconds": 141.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -788,7 +788,7 @@
     {
       "n": 86,
       "chiangMai": "1:01:37 PM",
-      "offsetSeconds": 1554.4,
+      "offsetSeconds": 142.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -797,7 +797,7 @@
     {
       "n": 87,
       "chiangMai": "1:01:41 PM",
-      "offsetSeconds": 1558.1,
+      "offsetSeconds": 145.9,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -806,7 +806,7 @@
     {
       "n": 88,
       "chiangMai": "1:01:42 PM",
-      "offsetSeconds": 1559.1,
+      "offsetSeconds": 146.9,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -815,7 +815,7 @@
     {
       "n": 89,
       "chiangMai": "1:01:47 PM",
-      "offsetSeconds": 1563.7,
+      "offsetSeconds": 151.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -824,7 +824,7 @@
     {
       "n": 90,
       "chiangMai": "1:01:52 PM",
-      "offsetSeconds": 1568.7,
+      "offsetSeconds": 156.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -833,7 +833,7 @@
     {
       "n": 91,
       "chiangMai": "1:01:55 PM",
-      "offsetSeconds": 1571.7,
+      "offsetSeconds": 159.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -842,7 +842,7 @@
     {
       "n": 92,
       "chiangMai": "1:01:56 PM",
-      "offsetSeconds": 1573.4,
+      "offsetSeconds": 161.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -851,7 +851,7 @@
     {
       "n": 93,
       "chiangMai": "1:02:00 PM",
-      "offsetSeconds": 1576.9,
+      "offsetSeconds": 164.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -860,7 +860,7 @@
     {
       "n": 94,
       "chiangMai": "1:02:01 PM",
-      "offsetSeconds": 1578.5,
+      "offsetSeconds": 166.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -869,7 +869,7 @@
     {
       "n": 95,
       "chiangMai": "1:02:03 PM",
-      "offsetSeconds": 1580.4,
+      "offsetSeconds": 168.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -878,7 +878,7 @@
     {
       "n": 96,
       "chiangMai": "1:02:07 PM",
-      "offsetSeconds": 1584.1,
+      "offsetSeconds": 172.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -887,7 +887,7 @@
     {
       "n": 97,
       "chiangMai": "1:02:09 PM",
-      "offsetSeconds": 1586.1,
+      "offsetSeconds": 173.9,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -896,7 +896,7 @@
     {
       "n": 98,
       "chiangMai": "1:02:10 PM",
-      "offsetSeconds": 1587.4,
+      "offsetSeconds": 175.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -905,7 +905,7 @@
     {
       "n": 99,
       "chiangMai": "1:02:13 PM",
-      "offsetSeconds": 1590.4,
+      "offsetSeconds": 178.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -914,7 +914,7 @@
     {
       "n": 100,
       "chiangMai": "1:02:18 PM",
-      "offsetSeconds": 1594.7,
+      "offsetSeconds": 182.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -923,7 +923,7 @@
     {
       "n": 101,
       "chiangMai": "1:02:23 PM",
-      "offsetSeconds": 1599.7,
+      "offsetSeconds": 187.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -932,7 +932,7 @@
     {
       "n": 102,
       "chiangMai": "1:02:24 PM",
-      "offsetSeconds": 1601.5,
+      "offsetSeconds": 189.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -941,7 +941,7 @@
     {
       "n": 103,
       "chiangMai": "1:02:24 PM",
-      "offsetSeconds": 1601.5,
+      "offsetSeconds": 189.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -950,7 +950,7 @@
     {
       "n": 104,
       "chiangMai": "1:02:25 PM",
-      "offsetSeconds": 1602.3,
+      "offsetSeconds": 190.2,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -959,7 +959,7 @@
     {
       "n": 105,
       "chiangMai": "1:02:26 PM",
-      "offsetSeconds": 1603.5,
+      "offsetSeconds": 191.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -968,7 +968,7 @@
     {
       "n": 106,
       "chiangMai": "1:02:30 PM",
-      "offsetSeconds": 1607.4,
+      "offsetSeconds": 195.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -977,7 +977,7 @@
     {
       "n": 107,
       "chiangMai": "1:02:32 PM",
-      "offsetSeconds": 1609.4,
+      "offsetSeconds": 197.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -986,7 +986,7 @@
     {
       "n": 108,
       "chiangMai": "1:02:33 PM",
-      "offsetSeconds": 1609.7,
+      "offsetSeconds": 197.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -995,7 +995,7 @@
     {
       "n": 109,
       "chiangMai": "1:02:38 PM",
-      "offsetSeconds": 1614.7,
+      "offsetSeconds": 202.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1004,7 +1004,7 @@
     {
       "n": 110,
       "chiangMai": "1:02:43 PM",
-      "offsetSeconds": 1619.7,
+      "offsetSeconds": 207.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1013,7 +1013,7 @@
     {
       "n": 111,
       "chiangMai": "1:02:48 PM",
-      "offsetSeconds": 1624.7,
+      "offsetSeconds": 212.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1022,7 +1022,7 @@
     {
       "n": 112,
       "chiangMai": "1:02:51 PM",
-      "offsetSeconds": 1628.4,
+      "offsetSeconds": 216.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1031,7 +1031,7 @@
     {
       "n": 113,
       "chiangMai": "1:02:55 PM",
-      "offsetSeconds": 1632.1,
+      "offsetSeconds": 220.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1040,7 +1040,7 @@
     {
       "n": 114,
       "chiangMai": "1:02:56 PM",
-      "offsetSeconds": 1632.9,
+      "offsetSeconds": 220.8,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1049,7 +1049,7 @@
     {
       "n": 115,
       "chiangMai": "1:03:03 PM",
-      "offsetSeconds": 1639.7,
+      "offsetSeconds": 227.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1058,7 +1058,7 @@
     {
       "n": 116,
       "chiangMai": "1:03:04 PM",
-      "offsetSeconds": 1641.4,
+      "offsetSeconds": 229.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1067,7 +1067,7 @@
     {
       "n": 117,
       "chiangMai": "1:03:10 PM",
-      "offsetSeconds": 1646.7,
+      "offsetSeconds": 234.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1076,7 +1076,7 @@
     {
       "n": 118,
       "chiangMai": "1:03:11 PM",
-      "offsetSeconds": 1648.4,
+      "offsetSeconds": 236.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1085,7 +1085,7 @@
     {
       "n": 119,
       "chiangMai": "1:03:12 PM",
-      "offsetSeconds": 1649.1,
+      "offsetSeconds": 237.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1094,7 +1094,7 @@
     {
       "n": 120,
       "chiangMai": "1:03:14 PM",
-      "offsetSeconds": 1650.7,
+      "offsetSeconds": 238.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1103,7 +1103,7 @@
     {
       "n": 121,
       "chiangMai": "1:03:16 PM",
-      "offsetSeconds": 1653.4,
+      "offsetSeconds": 241.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1112,7 +1112,7 @@
     {
       "n": 122,
       "chiangMai": "1:03:19 PM",
-      "offsetSeconds": 1655.7,
+      "offsetSeconds": 243.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1121,7 +1121,7 @@
     {
       "n": 123,
       "chiangMai": "1:03:32 PM",
-      "offsetSeconds": 1669.1,
+      "offsetSeconds": 257.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1130,7 +1130,7 @@
     {
       "n": 124,
       "chiangMai": "1:03:37 PM",
-      "offsetSeconds": 1674.1,
+      "offsetSeconds": 262.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1139,7 +1139,7 @@
     {
       "n": 125,
       "chiangMai": "1:03:55 PM",
-      "offsetSeconds": 1692.1,
+      "offsetSeconds": 280.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1148,7 +1148,7 @@
     {
       "n": 126,
       "chiangMai": "1:04:01 PM",
-      "offsetSeconds": 1697.8,
+      "offsetSeconds": 285.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1157,7 +1157,7 @@
     {
       "n": 127,
       "chiangMai": "1:04:05 PM",
-      "offsetSeconds": 1702.2,
+      "offsetSeconds": 290.1,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1166,7 +1166,7 @@
     {
       "n": 128,
       "chiangMai": "1:04:07 PM",
-      "offsetSeconds": 1703.7,
+      "offsetSeconds": 291.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1175,7 +1175,7 @@
     {
       "n": 129,
       "chiangMai": "1:04:16 PM",
-      "offsetSeconds": 1713.1,
+      "offsetSeconds": 301.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1184,7 +1184,7 @@
     {
       "n": 130,
       "chiangMai": "1:04:19 PM",
-      "offsetSeconds": 1716.1,
+      "offsetSeconds": 304.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1193,7 +1193,7 @@
     {
       "n": 131,
       "chiangMai": "1:04:22 PM",
-      "offsetSeconds": 1718.7,
+      "offsetSeconds": 306.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1202,7 +1202,7 @@
     {
       "n": 132,
       "chiangMai": "1:04:25 PM",
-      "offsetSeconds": 1721.8,
+      "offsetSeconds": 309.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1211,7 +1211,7 @@
     {
       "n": 133,
       "chiangMai": "1:04:27 PM",
-      "offsetSeconds": 1723.7,
+      "offsetSeconds": 311.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1220,7 +1220,7 @@
     {
       "n": 134,
       "chiangMai": "1:04:48 PM",
-      "offsetSeconds": 1745.1,
+      "offsetSeconds": 332.9,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1229,7 +1229,7 @@
     {
       "n": 135,
       "chiangMai": "1:04:54 PM",
-      "offsetSeconds": 1751.5,
+      "offsetSeconds": 339.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1238,7 +1238,7 @@
     {
       "n": 136,
       "chiangMai": "1:05:07 PM",
-      "offsetSeconds": 1764.1,
+      "offsetSeconds": 351.9,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1247,7 +1247,7 @@
     {
       "n": 137,
       "chiangMai": "1:06:09 PM",
-      "offsetSeconds": 1826.1,
+      "offsetSeconds": 414.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1256,7 +1256,7 @@
     {
       "n": 138,
       "chiangMai": "1:06:12 PM",
-      "offsetSeconds": 1828.8,
+      "offsetSeconds": 416.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1265,7 +1265,7 @@
     {
       "n": 139,
       "chiangMai": "1:06:12 PM",
-      "offsetSeconds": 1829.2,
+      "offsetSeconds": 417.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1274,7 +1274,7 @@
     {
       "n": 140,
       "chiangMai": "1:06:37 PM",
-      "offsetSeconds": 1854.1,
+      "offsetSeconds": 442.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1283,7 +1283,7 @@
     {
       "n": 141,
       "chiangMai": "1:07:24 PM",
-      "offsetSeconds": 1901.4,
+      "offsetSeconds": 489.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1292,7 +1292,7 @@
     {
       "n": 142,
       "chiangMai": "1:07:27 PM",
-      "offsetSeconds": 1903.8,
+      "offsetSeconds": 491.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1301,7 +1301,7 @@
     {
       "n": 143,
       "chiangMai": "1:07:34 PM",
-      "offsetSeconds": 1911.4,
+      "offsetSeconds": 499.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1310,7 +1310,7 @@
     {
       "n": 144,
       "chiangMai": "1:07:43 PM",
-      "offsetSeconds": 1919.8,
+      "offsetSeconds": 507.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1319,7 +1319,7 @@
     {
       "n": 145,
       "chiangMai": "1:07:49 PM",
-      "offsetSeconds": 1926.1,
+      "offsetSeconds": 514.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1328,7 +1328,7 @@
     {
       "n": 146,
       "chiangMai": "1:07:57 PM",
-      "offsetSeconds": 1934.4,
+      "offsetSeconds": 522.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1337,7 +1337,7 @@
     {
       "n": 147,
       "chiangMai": "1:08:04 PM",
-      "offsetSeconds": 1941.4,
+      "offsetSeconds": 529.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1346,7 +1346,7 @@
     {
       "n": 148,
       "chiangMai": "1:08:40 PM",
-      "offsetSeconds": 1977.4,
+      "offsetSeconds": 565.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1355,7 +1355,7 @@
     {
       "n": 149,
       "chiangMai": "1:08:49 PM",
-      "offsetSeconds": 1986.3,
+      "offsetSeconds": 574.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1364,7 +1364,7 @@
     {
       "n": 150,
       "chiangMai": "1:08:51 PM",
-      "offsetSeconds": 1987.8,
+      "offsetSeconds": 575.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1373,7 +1373,7 @@
     {
       "n": 151,
       "chiangMai": "1:08:58 PM",
-      "offsetSeconds": 1995.5,
+      "offsetSeconds": 583.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1382,7 +1382,7 @@
     {
       "n": 152,
       "chiangMai": "1:09:00 PM",
-      "offsetSeconds": 1997.6,
+      "offsetSeconds": 585.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1391,7 +1391,7 @@
     {
       "n": 153,
       "chiangMai": "1:09:03 PM",
-      "offsetSeconds": 2000.1,
+      "offsetSeconds": 588.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1400,7 +1400,7 @@
     {
       "n": 154,
       "chiangMai": "1:09:05 PM",
-      "offsetSeconds": 2002.3,
+      "offsetSeconds": 590.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1409,7 +1409,7 @@
     {
       "n": 155,
       "chiangMai": "1:09:07 PM",
-      "offsetSeconds": 2004.1,
+      "offsetSeconds": 592.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1418,7 +1418,7 @@
     {
       "n": 156,
       "chiangMai": "1:09:15 PM",
-      "offsetSeconds": 2011.8,
+      "offsetSeconds": 599.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1427,7 +1427,7 @@
     {
       "n": 157,
       "chiangMai": "1:09:20 PM",
-      "offsetSeconds": 2017.4,
+      "offsetSeconds": 605.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1436,7 +1436,7 @@
     {
       "n": 158,
       "chiangMai": "1:09:22 PM",
-      "offsetSeconds": 2019.1,
+      "offsetSeconds": 607.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1445,7 +1445,7 @@
     {
       "n": 159,
       "chiangMai": "1:09:22 PM",
-      "offsetSeconds": 2019.4,
+      "offsetSeconds": 607.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1454,7 +1454,7 @@
     {
       "n": 160,
       "chiangMai": "1:09:28 PM",
-      "offsetSeconds": 2024.8,
+      "offsetSeconds": 612.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1463,7 +1463,7 @@
     {
       "n": 161,
       "chiangMai": "1:09:54 PM",
-      "offsetSeconds": 2051.1,
+      "offsetSeconds": 638.9,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1472,7 +1472,7 @@
     {
       "n": 162,
       "chiangMai": "1:10:03 PM",
-      "offsetSeconds": 2059.8,
+      "offsetSeconds": 647.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1481,7 +1481,7 @@
     {
       "n": 163,
       "chiangMai": "1:10:05 PM",
-      "offsetSeconds": 2062.4,
+      "offsetSeconds": 650.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1490,7 +1490,7 @@
     {
       "n": 164,
       "chiangMai": "1:10:08 PM",
-      "offsetSeconds": 2064.7,
+      "offsetSeconds": 652.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1499,7 +1499,7 @@
     {
       "n": 165,
       "chiangMai": "1:10:13 PM",
-      "offsetSeconds": 2069.7,
+      "offsetSeconds": 657.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1508,7 +1508,7 @@
     {
       "n": 166,
       "chiangMai": "1:10:18 PM",
-      "offsetSeconds": 2074.8,
+      "offsetSeconds": 662.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1517,7 +1517,7 @@
     {
       "n": 167,
       "chiangMai": "1:10:23 PM",
-      "offsetSeconds": 2079.8,
+      "offsetSeconds": 667.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1526,7 +1526,7 @@
     {
       "n": 168,
       "chiangMai": "1:10:24 PM",
-      "offsetSeconds": 2081.5,
+      "offsetSeconds": 669.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1535,7 +1535,7 @@
     {
       "n": 169,
       "chiangMai": "1:10:28 PM",
-      "offsetSeconds": 2084.8,
+      "offsetSeconds": 672.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1544,7 +1544,7 @@
     {
       "n": 170,
       "chiangMai": "1:10:29 PM",
-      "offsetSeconds": 2086.5,
+      "offsetSeconds": 674.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1553,7 +1553,7 @@
     {
       "n": 171,
       "chiangMai": "1:10:33 PM",
-      "offsetSeconds": 2090.5,
+      "offsetSeconds": 678.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1562,7 +1562,7 @@
     {
       "n": 172,
       "chiangMai": "1:10:37 PM",
-      "offsetSeconds": 2094.2,
+      "offsetSeconds": 682.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1571,7 +1571,7 @@
     {
       "n": 173,
       "chiangMai": "1:10:42 PM",
-      "offsetSeconds": 2099.1,
+      "offsetSeconds": 687.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1580,7 +1580,7 @@
     {
       "n": 174,
       "chiangMai": "1:10:46 PM",
-      "offsetSeconds": 2103.1,
+      "offsetSeconds": 691.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1589,7 +1589,7 @@
     {
       "n": 175,
       "chiangMai": "1:10:47 PM",
-      "offsetSeconds": 2104.1,
+      "offsetSeconds": 692.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1598,7 +1598,7 @@
     {
       "n": 176,
       "chiangMai": "1:10:52 PM",
-      "offsetSeconds": 2109.1,
+      "offsetSeconds": 697.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1607,7 +1607,7 @@
     {
       "n": 177,
       "chiangMai": "1:10:55 PM",
-      "offsetSeconds": 2112.1,
+      "offsetSeconds": 700.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1616,7 +1616,7 @@
     {
       "n": 178,
       "chiangMai": "1:10:57 PM",
-      "offsetSeconds": 2113.9,
+      "offsetSeconds": 701.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1625,7 +1625,7 @@
     {
       "n": 179,
       "chiangMai": "1:10:59 PM",
-      "offsetSeconds": 2115.8,
+      "offsetSeconds": 703.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1634,7 +1634,7 @@
     {
       "n": 180,
       "chiangMai": "1:11:00 PM",
-      "offsetSeconds": 2116.8,
+      "offsetSeconds": 704.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1643,7 +1643,7 @@
     {
       "n": 181,
       "chiangMai": "1:11:00 PM",
-      "offsetSeconds": 2116.8,
+      "offsetSeconds": 704.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1652,7 +1652,7 @@
     {
       "n": 182,
       "chiangMai": "1:11:02 PM",
-      "offsetSeconds": 2119.4,
+      "offsetSeconds": 707.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1661,7 +1661,7 @@
     {
       "n": 183,
       "chiangMai": "1:11:05 PM",
-      "offsetSeconds": 2122.1,
+      "offsetSeconds": 710.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1670,7 +1670,7 @@
     {
       "n": 184,
       "chiangMai": "1:11:09 PM",
-      "offsetSeconds": 2125.8,
+      "offsetSeconds": 713.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1679,7 +1679,7 @@
     {
       "n": 185,
       "chiangMai": "1:11:12 PM",
-      "offsetSeconds": 2129.6,
+      "offsetSeconds": 717.4,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1688,7 +1688,7 @@
     {
       "n": 186,
       "chiangMai": "1:11:14 PM",
-      "offsetSeconds": 2130.7,
+      "offsetSeconds": 718.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1697,7 +1697,7 @@
     {
       "n": 187,
       "chiangMai": "1:11:15 PM",
-      "offsetSeconds": 2132.1,
+      "offsetSeconds": 720.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1706,7 +1706,7 @@
     {
       "n": 188,
       "chiangMai": "1:11:19 PM",
-      "offsetSeconds": 2135.7,
+      "offsetSeconds": 723.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1715,7 +1715,7 @@
     {
       "n": 189,
       "chiangMai": "1:11:21 PM",
-      "offsetSeconds": 2138.5,
+      "offsetSeconds": 726.4,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1724,7 +1724,7 @@
     {
       "n": 190,
       "chiangMai": "1:11:23 PM",
-      "offsetSeconds": 2140.1,
+      "offsetSeconds": 728.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1733,7 +1733,7 @@
     {
       "n": 191,
       "chiangMai": "1:11:27 PM",
-      "offsetSeconds": 2143.8,
+      "offsetSeconds": 731.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1742,7 +1742,7 @@
     {
       "n": 192,
       "chiangMai": "1:11:30 PM",
-      "offsetSeconds": 2146.8,
+      "offsetSeconds": 734.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1751,7 +1751,7 @@
     {
       "n": 193,
       "chiangMai": "1:11:31 PM",
-      "offsetSeconds": 2148.4,
+      "offsetSeconds": 736.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1760,7 +1760,7 @@
     {
       "n": 194,
       "chiangMai": "1:11:32 PM",
-      "offsetSeconds": 2148.8,
+      "offsetSeconds": 736.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1769,7 +1769,7 @@
     {
       "n": 195,
       "chiangMai": "1:11:33 PM",
-      "offsetSeconds": 2149.8,
+      "offsetSeconds": 737.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1778,7 +1778,7 @@
     {
       "n": 196,
       "chiangMai": "1:11:37 PM",
-      "offsetSeconds": 2154.1,
+      "offsetSeconds": 742.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1787,7 +1787,7 @@
     {
       "n": 197,
       "chiangMai": "1:11:40 PM",
-      "offsetSeconds": 2157.1,
+      "offsetSeconds": 745.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1796,7 +1796,7 @@
     {
       "n": 198,
       "chiangMai": "1:11:41 PM",
-      "offsetSeconds": 2158.1,
+      "offsetSeconds": 746.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1805,7 +1805,7 @@
     {
       "n": 199,
       "chiangMai": "1:11:43 PM",
-      "offsetSeconds": 2159.8,
+      "offsetSeconds": 747.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1814,7 +1814,7 @@
     {
       "n": 200,
       "chiangMai": "1:11:47 PM",
-      "offsetSeconds": 2164.1,
+      "offsetSeconds": 752.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1823,7 +1823,7 @@
     {
       "n": 201,
       "chiangMai": "1:11:50 PM",
-      "offsetSeconds": 2166.8,
+      "offsetSeconds": 754.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1832,7 +1832,7 @@
     {
       "n": 202,
       "chiangMai": "1:11:55 PM",
-      "offsetSeconds": 2171.7,
+      "offsetSeconds": 759.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1841,7 +1841,7 @@
     {
       "n": 203,
       "chiangMai": "1:11:56 PM",
-      "offsetSeconds": 2173.1,
+      "offsetSeconds": 761.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1850,7 +1850,7 @@
     {
       "n": 204,
       "chiangMai": "1:11:57 PM",
-      "offsetSeconds": 2173.8,
+      "offsetSeconds": 761.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1859,7 +1859,7 @@
     {
       "n": 205,
       "chiangMai": "1:11:58 PM",
-      "offsetSeconds": 2175.4,
+      "offsetSeconds": 763.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1868,7 +1868,7 @@
     {
       "n": 206,
       "chiangMai": "1:12:02 PM",
-      "offsetSeconds": 2179.1,
+      "offsetSeconds": 767.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1877,7 +1877,7 @@
     {
       "n": 207,
       "chiangMai": "1:12:07 PM",
-      "offsetSeconds": 2184.1,
+      "offsetSeconds": 772.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1886,7 +1886,7 @@
     {
       "n": 208,
       "chiangMai": "1:12:11 PM",
-      "offsetSeconds": 2187.8,
+      "offsetSeconds": 775.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1895,7 +1895,7 @@
     {
       "n": 209,
       "chiangMai": "1:12:12 PM",
-      "offsetSeconds": 2189.2,
+      "offsetSeconds": 777.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1904,7 +1904,7 @@
     {
       "n": 210,
       "chiangMai": "1:12:13 PM",
-      "offsetSeconds": 2190.0,
+      "offsetSeconds": 777.9,
       "speaker": "Groka",
       "kind": "agent",
       "via": "text chat",
@@ -1913,7 +1913,7 @@
     {
       "n": 211,
       "chiangMai": "1:12:14 PM",
-      "offsetSeconds": 2190.8,
+      "offsetSeconds": 778.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1922,7 +1922,7 @@
     {
       "n": 212,
       "chiangMai": "1:12:17 PM",
-      "offsetSeconds": 2193.8,
+      "offsetSeconds": 781.7,
       "speaker": "Groka",
       "kind": "agent",
       "via": "text chat",
@@ -1931,7 +1931,7 @@
     {
       "n": 213,
       "chiangMai": "1:12:19 PM",
-      "offsetSeconds": 2196.0,
+      "offsetSeconds": 783.9,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1940,7 +1940,7 @@
     {
       "n": 214,
       "chiangMai": "1:12:24 PM",
-      "offsetSeconds": 2200.7,
+      "offsetSeconds": 788.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1949,7 +1949,7 @@
     {
       "n": 215,
       "chiangMai": "1:12:29 PM",
-      "offsetSeconds": 2205.7,
+      "offsetSeconds": 793.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1958,7 +1958,7 @@
     {
       "n": 216,
       "chiangMai": "1:12:32 PM",
-      "offsetSeconds": 2209.4,
+      "offsetSeconds": 797.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1967,7 +1967,7 @@
     {
       "n": 217,
       "chiangMai": "1:12:33 PM",
-      "offsetSeconds": 2210.2,
+      "offsetSeconds": 798.1,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1976,7 +1976,7 @@
     {
       "n": 218,
       "chiangMai": "1:12:38 PM",
-      "offsetSeconds": 2214.8,
+      "offsetSeconds": 802.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -1985,7 +1985,7 @@
     {
       "n": 219,
       "chiangMai": "1:12:41 PM",
-      "offsetSeconds": 2218.1,
+      "offsetSeconds": 806.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -1994,7 +1994,7 @@
     {
       "n": 220,
       "chiangMai": "1:12:43 PM",
-      "offsetSeconds": 2219.7,
+      "offsetSeconds": 807.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2003,7 +2003,7 @@
     {
       "n": 221,
       "chiangMai": "1:12:48 PM",
-      "offsetSeconds": 2224.8,
+      "offsetSeconds": 812.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2012,7 +2012,7 @@
     {
       "n": 222,
       "chiangMai": "1:12:52 PM",
-      "offsetSeconds": 2228.7,
+      "offsetSeconds": 816.6,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2021,7 +2021,7 @@
     {
       "n": 223,
       "chiangMai": "1:12:52 PM",
-      "offsetSeconds": 2229.1,
+      "offsetSeconds": 817.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2030,7 +2030,7 @@
     {
       "n": 224,
       "chiangMai": "1:12:53 PM",
-      "offsetSeconds": 2230.4,
+      "offsetSeconds": 818.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2039,7 +2039,7 @@
     {
       "n": 225,
       "chiangMai": "1:13:04 PM",
-      "offsetSeconds": 2241.4,
+      "offsetSeconds": 829.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2048,7 +2048,7 @@
     {
       "n": 226,
       "chiangMai": "1:13:08 PM",
-      "offsetSeconds": 2245.1,
+      "offsetSeconds": 833.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2057,7 +2057,7 @@
     {
       "n": 227,
       "chiangMai": "1:20:43 PM",
-      "offsetSeconds": 2700.6,
+      "offsetSeconds": 1288.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2066,7 +2066,7 @@
     {
       "n": 228,
       "chiangMai": "1:20:52 PM",
-      "offsetSeconds": 2708.9,
+      "offsetSeconds": 1296.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2075,7 +2075,7 @@
     {
       "n": 229,
       "chiangMai": "1:20:59 PM",
-      "offsetSeconds": 2716.6,
+      "offsetSeconds": 1304.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2084,7 +2084,7 @@
     {
       "n": 230,
       "chiangMai": "1:25:42 PM",
-      "offsetSeconds": 2999.5,
+      "offsetSeconds": 1587.4,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2093,7 +2093,7 @@
     {
       "n": 231,
       "chiangMai": "1:25:44 PM",
-      "offsetSeconds": 3001.1,
+      "offsetSeconds": 1589.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2102,7 +2102,7 @@
     {
       "n": 232,
       "chiangMai": "1:25:59 PM",
-      "offsetSeconds": 3016.1,
+      "offsetSeconds": 1604.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2111,7 +2111,7 @@
     {
       "n": 233,
       "chiangMai": "1:26:31 PM",
-      "offsetSeconds": 3048.5,
+      "offsetSeconds": 1636.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2120,7 +2120,7 @@
     {
       "n": 234,
       "chiangMai": "1:26:39 PM",
-      "offsetSeconds": 3056.5,
+      "offsetSeconds": 1644.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2129,7 +2129,7 @@
     {
       "n": 235,
       "chiangMai": "1:26:51 PM",
-      "offsetSeconds": 3068.4,
+      "offsetSeconds": 1656.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2138,7 +2138,7 @@
     {
       "n": 236,
       "chiangMai": "1:26:55 PM",
-      "offsetSeconds": 3071.8,
+      "offsetSeconds": 1659.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2147,7 +2147,7 @@
     {
       "n": 237,
       "chiangMai": "1:27:02 PM",
-      "offsetSeconds": 3079.1,
+      "offsetSeconds": 1667.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2156,7 +2156,7 @@
     {
       "n": 238,
       "chiangMai": "1:27:07 PM",
-      "offsetSeconds": 3084.5,
+      "offsetSeconds": 1672.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2165,7 +2165,7 @@
     {
       "n": 239,
       "chiangMai": "1:27:10 PM",
-      "offsetSeconds": 3087.5,
+      "offsetSeconds": 1675.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2174,7 +2174,7 @@
     {
       "n": 240,
       "chiangMai": "1:27:11 PM",
-      "offsetSeconds": 3088.3,
+      "offsetSeconds": 1676.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2183,7 +2183,7 @@
     {
       "n": 241,
       "chiangMai": "1:27:20 PM",
-      "offsetSeconds": 3097.1,
+      "offsetSeconds": 1685.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2192,7 +2192,7 @@
     {
       "n": 242,
       "chiangMai": "1:27:23 PM",
-      "offsetSeconds": 3100.5,
+      "offsetSeconds": 1688.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2201,7 +2201,7 @@
     {
       "n": 243,
       "chiangMai": "1:27:26 PM",
-      "offsetSeconds": 3102.8,
+      "offsetSeconds": 1690.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2210,7 +2210,7 @@
     {
       "n": 244,
       "chiangMai": "1:27:26 PM",
-      "offsetSeconds": 3103.5,
+      "offsetSeconds": 1691.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2219,7 +2219,7 @@
     {
       "n": 245,
       "chiangMai": "1:27:34 PM",
-      "offsetSeconds": 3110.8,
+      "offsetSeconds": 1698.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2228,7 +2228,7 @@
     {
       "n": 246,
       "chiangMai": "1:27:39 PM",
-      "offsetSeconds": 3116.4,
+      "offsetSeconds": 1704.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2237,7 +2237,7 @@
     {
       "n": 247,
       "chiangMai": "1:27:41 PM",
-      "offsetSeconds": 3118.1,
+      "offsetSeconds": 1706.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2246,7 +2246,7 @@
     {
       "n": 248,
       "chiangMai": "1:27:49 PM",
-      "offsetSeconds": 3126.1,
+      "offsetSeconds": 1714.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2255,7 +2255,7 @@
     {
       "n": 249,
       "chiangMai": "1:28:02 PM",
-      "offsetSeconds": 3139.4,
+      "offsetSeconds": 1727.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2264,7 +2264,7 @@
     {
       "n": 250,
       "chiangMai": "1:28:03 PM",
-      "offsetSeconds": 3140.2,
+      "offsetSeconds": 1728.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2273,7 +2273,7 @@
     {
       "n": 251,
       "chiangMai": "1:28:13 PM",
-      "offsetSeconds": 3150.4,
+      "offsetSeconds": 1738.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2282,7 +2282,7 @@
     {
       "n": 252,
       "chiangMai": "1:28:15 PM",
-      "offsetSeconds": 3151.9,
+      "offsetSeconds": 1739.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2291,7 +2291,7 @@
     {
       "n": 253,
       "chiangMai": "1:28:22 PM",
-      "offsetSeconds": 3158.8,
+      "offsetSeconds": 1746.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2300,7 +2300,7 @@
     {
       "n": 254,
       "chiangMai": "1:28:30 PM",
-      "offsetSeconds": 3167.2,
+      "offsetSeconds": 1755.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2309,7 +2309,7 @@
     {
       "n": 255,
       "chiangMai": "1:28:39 PM",
-      "offsetSeconds": 3176.1,
+      "offsetSeconds": 1764.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2318,7 +2318,7 @@
     {
       "n": 256,
       "chiangMai": "1:28:42 PM",
-      "offsetSeconds": 3179.1,
+      "offsetSeconds": 1767.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2327,7 +2327,7 @@
     {
       "n": 257,
       "chiangMai": "1:28:46 PM",
-      "offsetSeconds": 3182.8,
+      "offsetSeconds": 1770.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2336,7 +2336,7 @@
     {
       "n": 258,
       "chiangMai": "1:28:52 PM",
-      "offsetSeconds": 3189.1,
+      "offsetSeconds": 1777.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2345,7 +2345,7 @@
     {
       "n": 259,
       "chiangMai": "1:28:58 PM",
-      "offsetSeconds": 3194.8,
+      "offsetSeconds": 1782.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2354,7 +2354,7 @@
     {
       "n": 260,
       "chiangMai": "1:29:00 PM",
-      "offsetSeconds": 3197.1,
+      "offsetSeconds": 1785.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2363,7 +2363,7 @@
     {
       "n": 261,
       "chiangMai": "1:29:01 PM",
-      "offsetSeconds": 3197.8,
+      "offsetSeconds": 1785.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2372,7 +2372,7 @@
     {
       "n": 262,
       "chiangMai": "1:29:06 PM",
-      "offsetSeconds": 3203.5,
+      "offsetSeconds": 1791.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2381,7 +2381,7 @@
     {
       "n": 263,
       "chiangMai": "1:29:12 PM",
-      "offsetSeconds": 3209.1,
+      "offsetSeconds": 1797.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2390,7 +2390,7 @@
     {
       "n": 264,
       "chiangMai": "1:30:20 PM",
-      "offsetSeconds": 3276.7,
+      "offsetSeconds": 1864.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2399,7 +2399,7 @@
     {
       "n": 265,
       "chiangMai": "1:30:26 PM",
-      "offsetSeconds": 3283.1,
+      "offsetSeconds": 1871.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2408,7 +2408,7 @@
     {
       "n": 266,
       "chiangMai": "1:30:43 PM",
-      "offsetSeconds": 3300.1,
+      "offsetSeconds": 1888.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2417,7 +2417,7 @@
     {
       "n": 267,
       "chiangMai": "1:30:49 PM",
-      "offsetSeconds": 3306.1,
+      "offsetSeconds": 1894.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2426,7 +2426,7 @@
     {
       "n": 268,
       "chiangMai": "1:30:53 PM",
-      "offsetSeconds": 3309.8,
+      "offsetSeconds": 1897.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2435,7 +2435,7 @@
     {
       "n": 269,
       "chiangMai": "1:31:05 PM",
-      "offsetSeconds": 3321.8,
+      "offsetSeconds": 1909.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2444,7 +2444,7 @@
     {
       "n": 270,
       "chiangMai": "1:31:09 PM",
-      "offsetSeconds": 3326.0,
+      "offsetSeconds": 1913.9,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2453,7 +2453,7 @@
     {
       "n": 271,
       "chiangMai": "1:31:13 PM",
-      "offsetSeconds": 3329.8,
+      "offsetSeconds": 1917.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2462,7 +2462,7 @@
     {
       "n": 272,
       "chiangMai": "1:31:18 PM",
-      "offsetSeconds": 3335.2,
+      "offsetSeconds": 1923.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2471,7 +2471,7 @@
     {
       "n": 273,
       "chiangMai": "1:31:20 PM",
-      "offsetSeconds": 3337.1,
+      "offsetSeconds": 1925.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2480,7 +2480,7 @@
     {
       "n": 274,
       "chiangMai": "1:31:27 PM",
-      "offsetSeconds": 3343.8,
+      "offsetSeconds": 1931.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2489,7 +2489,7 @@
     {
       "n": 275,
       "chiangMai": "1:31:32 PM",
-      "offsetSeconds": 3349.1,
+      "offsetSeconds": 1937.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2498,7 +2498,7 @@
     {
       "n": 276,
       "chiangMai": "1:31:34 PM",
-      "offsetSeconds": 3351.6,
+      "offsetSeconds": 1939.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2507,7 +2507,7 @@
     {
       "n": 277,
       "chiangMai": "1:31:38 PM",
-      "offsetSeconds": 3355.2,
+      "offsetSeconds": 1943.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2516,7 +2516,7 @@
     {
       "n": 278,
       "chiangMai": "1:31:43 PM",
-      "offsetSeconds": 3360.5,
+      "offsetSeconds": 1948.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2525,7 +2525,7 @@
     {
       "n": 279,
       "chiangMai": "1:31:46 PM",
-      "offsetSeconds": 3362.9,
+      "offsetSeconds": 1950.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2534,7 +2534,7 @@
     {
       "n": 280,
       "chiangMai": "1:31:48 PM",
-      "offsetSeconds": 3365.1,
+      "offsetSeconds": 1953.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2543,7 +2543,7 @@
     {
       "n": 281,
       "chiangMai": "1:32:12 PM",
-      "offsetSeconds": 3389.4,
+      "offsetSeconds": 1977.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2552,7 +2552,7 @@
     {
       "n": 282,
       "chiangMai": "1:32:14 PM",
-      "offsetSeconds": 3391.1,
+      "offsetSeconds": 1979.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2561,7 +2561,7 @@
     {
       "n": 283,
       "chiangMai": "1:32:20 PM",
-      "offsetSeconds": 3396.8,
+      "offsetSeconds": 1984.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2570,7 +2570,7 @@
     {
       "n": 284,
       "chiangMai": "1:32:23 PM",
-      "offsetSeconds": 3399.8,
+      "offsetSeconds": 1987.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2579,7 +2579,7 @@
     {
       "n": 285,
       "chiangMai": "1:32:28 PM",
-      "offsetSeconds": 3404.8,
+      "offsetSeconds": 1992.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2588,7 +2588,7 @@
     {
       "n": 286,
       "chiangMai": "1:32:30 PM",
-      "offsetSeconds": 3406.8,
+      "offsetSeconds": 1994.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2597,7 +2597,7 @@
     {
       "n": 287,
       "chiangMai": "1:32:33 PM",
-      "offsetSeconds": 3409.8,
+      "offsetSeconds": 1997.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2606,7 +2606,7 @@
     {
       "n": 288,
       "chiangMai": "1:35:00 PM",
-      "offsetSeconds": 3557.4,
+      "offsetSeconds": 2145.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2615,7 +2615,7 @@
     {
       "n": 289,
       "chiangMai": "1:35:02 PM",
-      "offsetSeconds": 3559.2,
+      "offsetSeconds": 2147.1,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2624,7 +2624,7 @@
     {
       "n": 290,
       "chiangMai": "1:35:03 PM",
-      "offsetSeconds": 3560.5,
+      "offsetSeconds": 2148.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2633,7 +2633,7 @@
     {
       "n": 291,
       "chiangMai": "1:35:03 PM",
-      "offsetSeconds": 3560.5,
+      "offsetSeconds": 2148.3,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2642,7 +2642,7 @@
     {
       "n": 292,
       "chiangMai": "1:35:05 PM",
-      "offsetSeconds": 3561.7,
+      "offsetSeconds": 2149.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2651,7 +2651,7 @@
     {
       "n": 293,
       "chiangMai": "1:35:06 PM",
-      "offsetSeconds": 3563.1,
+      "offsetSeconds": 2151.0,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2660,7 +2660,7 @@
     {
       "n": 294,
       "chiangMai": "1:35:08 PM",
-      "offsetSeconds": 3565.3,
+      "offsetSeconds": 2153.2,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2669,7 +2669,7 @@
     {
       "n": 295,
       "chiangMai": "1:35:09 PM",
-      "offsetSeconds": 3565.8,
+      "offsetSeconds": 2153.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2678,7 +2678,7 @@
     {
       "n": 296,
       "chiangMai": "1:35:10 PM",
-      "offsetSeconds": 3566.8,
+      "offsetSeconds": 2154.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2687,7 +2687,7 @@
     {
       "n": 297,
       "chiangMai": "1:35:10 PM",
-      "offsetSeconds": 3566.8,
+      "offsetSeconds": 2154.7,
       "speaker": "Sonya",
       "kind": "human",
       "via": null,
@@ -2696,7 +2696,7 @@
     {
       "n": 298,
       "chiangMai": "1:35:22 PM",
-      "offsetSeconds": 3578.8,
+      "offsetSeconds": 2166.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2705,7 +2705,7 @@
     {
       "n": 299,
       "chiangMai": "1:35:28 PM",
-      "offsetSeconds": 3584.8,
+      "offsetSeconds": 2172.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2714,7 +2714,7 @@
     {
       "n": 300,
       "chiangMai": "1:35:28 PM",
-      "offsetSeconds": 3585.6,
+      "offsetSeconds": 2173.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2723,7 +2723,7 @@
     {
       "n": 301,
       "chiangMai": "1:35:33 PM",
-      "offsetSeconds": 3589.8,
+      "offsetSeconds": 2177.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2732,7 +2732,7 @@
     {
       "n": 302,
       "chiangMai": "1:35:34 PM",
-      "offsetSeconds": 3591.5,
+      "offsetSeconds": 2179.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2741,7 +2741,7 @@
     {
       "n": 303,
       "chiangMai": "1:35:35 PM",
-      "offsetSeconds": 3591.8,
+      "offsetSeconds": 2179.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2750,7 +2750,7 @@
     {
       "n": 304,
       "chiangMai": "1:35:41 PM",
-      "offsetSeconds": 3598.1,
+      "offsetSeconds": 2186.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2759,7 +2759,7 @@
     {
       "n": 305,
       "chiangMai": "1:35:44 PM",
-      "offsetSeconds": 3601.5,
+      "offsetSeconds": 2189.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2768,7 +2768,7 @@
     {
       "n": 306,
       "chiangMai": "1:35:48 PM",
-      "offsetSeconds": 3605.1,
+      "offsetSeconds": 2193.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2777,7 +2777,7 @@
     {
       "n": 307,
       "chiangMai": "1:36:00 PM",
-      "offsetSeconds": 3616.7,
+      "offsetSeconds": 2204.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2786,7 +2786,7 @@
     {
       "n": 308,
       "chiangMai": "1:36:33 PM",
-      "offsetSeconds": 3650.5,
+      "offsetSeconds": 2238.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2795,7 +2795,7 @@
     {
       "n": 309,
       "chiangMai": "1:36:38 PM",
-      "offsetSeconds": 3655.4,
+      "offsetSeconds": 2243.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2804,7 +2804,7 @@
     {
       "n": 310,
       "chiangMai": "1:36:39 PM",
-      "offsetSeconds": 3656.2,
+      "offsetSeconds": 2244.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2813,7 +2813,7 @@
     {
       "n": 311,
       "chiangMai": "1:36:46 PM",
-      "offsetSeconds": 3663.4,
+      "offsetSeconds": 2251.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2822,7 +2822,7 @@
     {
       "n": 312,
       "chiangMai": "1:36:51 PM",
-      "offsetSeconds": 3668.1,
+      "offsetSeconds": 2256.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2831,7 +2831,7 @@
     {
       "n": 313,
       "chiangMai": "1:36:56 PM",
-      "offsetSeconds": 3673.1,
+      "offsetSeconds": 2261.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2840,7 +2840,7 @@
     {
       "n": 314,
       "chiangMai": "1:36:58 PM",
-      "offsetSeconds": 3674.7,
+      "offsetSeconds": 2262.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2849,7 +2849,7 @@
     {
       "n": 315,
       "chiangMai": "1:37:04 PM",
-      "offsetSeconds": 3681.5,
+      "offsetSeconds": 2269.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2858,7 +2858,7 @@
     {
       "n": 316,
       "chiangMai": "1:37:12 PM",
-      "offsetSeconds": 3689.1,
+      "offsetSeconds": 2277.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2867,7 +2867,7 @@
     {
       "n": 317,
       "chiangMai": "1:37:14 PM",
-      "offsetSeconds": 3690.8,
+      "offsetSeconds": 2278.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2876,7 +2876,7 @@
     {
       "n": 318,
       "chiangMai": "1:37:17 PM",
-      "offsetSeconds": 3693.8,
+      "offsetSeconds": 2281.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2885,7 +2885,7 @@
     {
       "n": 319,
       "chiangMai": "1:37:31 PM",
-      "offsetSeconds": 3707.8,
+      "offsetSeconds": 2295.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2894,7 +2894,7 @@
     {
       "n": 320,
       "chiangMai": "1:37:55 PM",
-      "offsetSeconds": 3732.4,
+      "offsetSeconds": 2320.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2903,7 +2903,7 @@
     {
       "n": 321,
       "chiangMai": "1:37:58 PM",
-      "offsetSeconds": 3735.5,
+      "offsetSeconds": 2323.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2912,7 +2912,7 @@
     {
       "n": 322,
       "chiangMai": "1:38:00 PM",
-      "offsetSeconds": 3737.5,
+      "offsetSeconds": 2325.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2921,7 +2921,7 @@
     {
       "n": 323,
       "chiangMai": "1:38:02 PM",
-      "offsetSeconds": 3739.1,
+      "offsetSeconds": 2327.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2930,7 +2930,7 @@
     {
       "n": 324,
       "chiangMai": "1:38:10 PM",
-      "offsetSeconds": 3746.6,
+      "offsetSeconds": 2334.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2939,7 +2939,7 @@
     {
       "n": 325,
       "chiangMai": "1:38:13 PM",
-      "offsetSeconds": 3750.5,
+      "offsetSeconds": 2338.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2948,7 +2948,7 @@
     {
       "n": 326,
       "chiangMai": "1:38:28 PM",
-      "offsetSeconds": 3765.2,
+      "offsetSeconds": 2353.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2957,7 +2957,7 @@
     {
       "n": 327,
       "chiangMai": "1:38:37 PM",
-      "offsetSeconds": 3774.1,
+      "offsetSeconds": 2362.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2966,7 +2966,7 @@
     {
       "n": 328,
       "chiangMai": "1:38:46 PM",
-      "offsetSeconds": 3783.1,
+      "offsetSeconds": 2371.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2975,7 +2975,7 @@
     {
       "n": 329,
       "chiangMai": "1:38:47 PM",
-      "offsetSeconds": 3783.8,
+      "offsetSeconds": 2371.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2984,7 +2984,7 @@
     {
       "n": 330,
       "chiangMai": "1:38:49 PM",
-      "offsetSeconds": 3786.1,
+      "offsetSeconds": 2374.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -2993,7 +2993,7 @@
     {
       "n": 331,
       "chiangMai": "1:39:03 PM",
-      "offsetSeconds": 3800.5,
+      "offsetSeconds": 2388.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3002,7 +3002,7 @@
     {
       "n": 332,
       "chiangMai": "1:39:07 PM",
-      "offsetSeconds": 3804.3,
+      "offsetSeconds": 2392.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3011,7 +3011,7 @@
     {
       "n": 333,
       "chiangMai": "1:39:11 PM",
-      "offsetSeconds": 3807.8,
+      "offsetSeconds": 2395.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3020,7 +3020,7 @@
     {
       "n": 334,
       "chiangMai": "1:39:14 PM",
-      "offsetSeconds": 3811.1,
+      "offsetSeconds": 2399.0,
       "speaker": "Groka",
       "kind": "agent",
       "via": "text chat",
@@ -3029,7 +3029,7 @@
     {
       "n": 335,
       "chiangMai": "1:39:30 PM",
-      "offsetSeconds": 3827.2,
+      "offsetSeconds": 2415.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3038,7 +3038,7 @@
     {
       "n": 336,
       "chiangMai": "1:39:49 PM",
-      "offsetSeconds": 3846.1,
+      "offsetSeconds": 2434.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3047,7 +3047,7 @@
     {
       "n": 337,
       "chiangMai": "1:40:02 PM",
-      "offsetSeconds": 3859.6,
+      "offsetSeconds": 2447.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3056,7 +3056,7 @@
     {
       "n": 338,
       "chiangMai": "1:40:11 PM",
-      "offsetSeconds": 3868.5,
+      "offsetSeconds": 2456.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3065,7 +3065,7 @@
     {
       "n": 339,
       "chiangMai": "1:40:13 PM",
-      "offsetSeconds": 3869.8,
+      "offsetSeconds": 2457.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3074,7 +3074,7 @@
     {
       "n": 340,
       "chiangMai": "1:40:16 PM",
-      "offsetSeconds": 3873.5,
+      "offsetSeconds": 2461.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3083,7 +3083,7 @@
     {
       "n": 341,
       "chiangMai": "1:40:19 PM",
-      "offsetSeconds": 3876.5,
+      "offsetSeconds": 2464.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3092,7 +3092,7 @@
     {
       "n": 342,
       "chiangMai": "1:40:29 PM",
-      "offsetSeconds": 3886.1,
+      "offsetSeconds": 2474.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3101,7 +3101,7 @@
     {
       "n": 343,
       "chiangMai": "1:40:38 PM",
-      "offsetSeconds": 3894.8,
+      "offsetSeconds": 2482.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3110,7 +3110,7 @@
     {
       "n": 344,
       "chiangMai": "1:40:39 PM",
-      "offsetSeconds": 3896.2,
+      "offsetSeconds": 2484.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3119,7 +3119,7 @@
     {
       "n": 345,
       "chiangMai": "1:40:47 PM",
-      "offsetSeconds": 3903.9,
+      "offsetSeconds": 2491.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3128,7 +3128,7 @@
     {
       "n": 346,
       "chiangMai": "1:40:59 PM",
-      "offsetSeconds": 3916.1,
+      "offsetSeconds": 2504.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3137,7 +3137,7 @@
     {
       "n": 347,
       "chiangMai": "1:41:14 PM",
-      "offsetSeconds": 3931.1,
+      "offsetSeconds": 2519.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3146,7 +3146,7 @@
     {
       "n": 348,
       "chiangMai": "1:41:21 PM",
-      "offsetSeconds": 3938.1,
+      "offsetSeconds": 2526.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3155,7 +3155,7 @@
     {
       "n": 349,
       "chiangMai": "1:41:23 PM",
-      "offsetSeconds": 3940.1,
+      "offsetSeconds": 2528.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3164,7 +3164,7 @@
     {
       "n": 350,
       "chiangMai": "1:41:24 PM",
-      "offsetSeconds": 3941.5,
+      "offsetSeconds": 2529.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3173,7 +3173,7 @@
     {
       "n": 351,
       "chiangMai": "1:41:26 PM",
-      "offsetSeconds": 3943.1,
+      "offsetSeconds": 2531.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3182,7 +3182,7 @@
     {
       "n": 352,
       "chiangMai": "1:41:27 PM",
-      "offsetSeconds": 3944.5,
+      "offsetSeconds": 2532.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3191,7 +3191,7 @@
     {
       "n": 353,
       "chiangMai": "1:41:27 PM",
-      "offsetSeconds": 3944.5,
+      "offsetSeconds": 2532.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3200,7 +3200,7 @@
     {
       "n": 354,
       "chiangMai": "1:41:30 PM",
-      "offsetSeconds": 3946.9,
+      "offsetSeconds": 2534.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3209,7 +3209,7 @@
     {
       "n": 355,
       "chiangMai": "1:41:32 PM",
-      "offsetSeconds": 3948.8,
+      "offsetSeconds": 2536.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3218,7 +3218,7 @@
     {
       "n": 356,
       "chiangMai": "1:41:33 PM",
-      "offsetSeconds": 3950.5,
+      "offsetSeconds": 2538.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3227,7 +3227,7 @@
     {
       "n": 357,
       "chiangMai": "1:42:22 PM",
-      "offsetSeconds": 3999.1,
+      "offsetSeconds": 2587.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3236,7 +3236,7 @@
     {
       "n": 358,
       "chiangMai": "1:42:56 PM",
-      "offsetSeconds": 4033.5,
+      "offsetSeconds": 2621.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3245,7 +3245,7 @@
     {
       "n": 359,
       "chiangMai": "1:42:59 PM",
-      "offsetSeconds": 4036.5,
+      "offsetSeconds": 2624.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3254,7 +3254,7 @@
     {
       "n": 360,
       "chiangMai": "1:43:21 PM",
-      "offsetSeconds": 4058.1,
+      "offsetSeconds": 2646.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3263,7 +3263,7 @@
     {
       "n": 361,
       "chiangMai": "1:43:24 PM",
-      "offsetSeconds": 4061.1,
+      "offsetSeconds": 2649.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3272,7 +3272,7 @@
     {
       "n": 362,
       "chiangMai": "1:43:31 PM",
-      "offsetSeconds": 4068.5,
+      "offsetSeconds": 2656.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3281,7 +3281,7 @@
     {
       "n": 363,
       "chiangMai": "1:43:57 PM",
-      "offsetSeconds": 4094.5,
+      "offsetSeconds": 2682.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3290,7 +3290,7 @@
     {
       "n": 364,
       "chiangMai": "1:44:01 PM",
-      "offsetSeconds": 4097.8,
+      "offsetSeconds": 2685.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3299,7 +3299,7 @@
     {
       "n": 365,
       "chiangMai": "1:44:05 PM",
-      "offsetSeconds": 4101.8,
+      "offsetSeconds": 2689.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3308,7 +3308,7 @@
     {
       "n": 366,
       "chiangMai": "1:44:10 PM",
-      "offsetSeconds": 4106.8,
+      "offsetSeconds": 2694.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3317,7 +3317,7 @@
     {
       "n": 367,
       "chiangMai": "1:44:16 PM",
-      "offsetSeconds": 4113.4,
+      "offsetSeconds": 2701.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3326,7 +3326,7 @@
     {
       "n": 368,
       "chiangMai": "1:44:17 PM",
-      "offsetSeconds": 4114.6,
+      "offsetSeconds": 2702.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3335,7 +3335,7 @@
     {
       "n": 369,
       "chiangMai": "1:44:21 PM",
-      "offsetSeconds": 4118.5,
+      "offsetSeconds": 2706.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3344,7 +3344,7 @@
     {
       "n": 370,
       "chiangMai": "1:44:23 PM",
-      "offsetSeconds": 4119.8,
+      "offsetSeconds": 2707.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3353,7 +3353,7 @@
     {
       "n": 371,
       "chiangMai": "1:44:25 PM",
-      "offsetSeconds": 4122.6,
+      "offsetSeconds": 2710.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3362,7 +3362,7 @@
     {
       "n": 372,
       "chiangMai": "1:44:29 PM",
-      "offsetSeconds": 4125.8,
+      "offsetSeconds": 2713.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3371,7 +3371,7 @@
     {
       "n": 373,
       "chiangMai": "1:44:33 PM",
-      "offsetSeconds": 4129.8,
+      "offsetSeconds": 2717.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3380,7 +3380,7 @@
     {
       "n": 374,
       "chiangMai": "1:44:37 PM",
-      "offsetSeconds": 4133.8,
+      "offsetSeconds": 2721.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3389,7 +3389,7 @@
     {
       "n": 375,
       "chiangMai": "1:44:44 PM",
-      "offsetSeconds": 4141.4,
+      "offsetSeconds": 2729.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3398,7 +3398,7 @@
     {
       "n": 376,
       "chiangMai": "1:44:46 PM",
-      "offsetSeconds": 4142.8,
+      "offsetSeconds": 2730.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3407,7 +3407,7 @@
     {
       "n": 377,
       "chiangMai": "1:44:48 PM",
-      "offsetSeconds": 4145.3,
+      "offsetSeconds": 2733.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3416,7 +3416,7 @@
     {
       "n": 378,
       "chiangMai": "1:45:09 PM",
-      "offsetSeconds": 4166.4,
+      "offsetSeconds": 2754.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3425,7 +3425,7 @@
     {
       "n": 379,
       "chiangMai": "1:45:13 PM",
-      "offsetSeconds": 4169.8,
+      "offsetSeconds": 2757.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3434,7 +3434,7 @@
     {
       "n": 380,
       "chiangMai": "1:45:17 PM",
-      "offsetSeconds": 4174.1,
+      "offsetSeconds": 2762.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3443,7 +3443,7 @@
     {
       "n": 381,
       "chiangMai": "1:45:20 PM",
-      "offsetSeconds": 4177.1,
+      "offsetSeconds": 2765.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3452,7 +3452,7 @@
     {
       "n": 382,
       "chiangMai": "1:45:23 PM",
-      "offsetSeconds": 4179.8,
+      "offsetSeconds": 2767.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3461,7 +3461,7 @@
     {
       "n": 383,
       "chiangMai": "1:45:27 PM",
-      "offsetSeconds": 4184.5,
+      "offsetSeconds": 2772.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3470,7 +3470,7 @@
     {
       "n": 384,
       "chiangMai": "1:45:30 PM",
-      "offsetSeconds": 4187.5,
+      "offsetSeconds": 2775.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3479,7 +3479,7 @@
     {
       "n": 385,
       "chiangMai": "1:45:35 PM",
-      "offsetSeconds": 4192.5,
+      "offsetSeconds": 2780.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3488,7 +3488,7 @@
     {
       "n": 386,
       "chiangMai": "1:45:42 PM",
-      "offsetSeconds": 4199.5,
+      "offsetSeconds": 2787.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3497,7 +3497,7 @@
     {
       "n": 387,
       "chiangMai": "1:45:42 PM",
-      "offsetSeconds": 4199.5,
+      "offsetSeconds": 2787.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3506,7 +3506,7 @@
     {
       "n": 388,
       "chiangMai": "1:45:45 PM",
-      "offsetSeconds": 4201.8,
+      "offsetSeconds": 2789.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3515,7 +3515,7 @@
     {
       "n": 389,
       "chiangMai": "1:46:02 PM",
-      "offsetSeconds": 4218.8,
+      "offsetSeconds": 2806.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3524,7 +3524,7 @@
     {
       "n": 390,
       "chiangMai": "1:46:40 PM",
-      "offsetSeconds": 4257.1,
+      "offsetSeconds": 2845.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3533,7 +3533,7 @@
     {
       "n": 391,
       "chiangMai": "1:46:42 PM",
-      "offsetSeconds": 4259.5,
+      "offsetSeconds": 2847.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3542,7 +3542,7 @@
     {
       "n": 392,
       "chiangMai": "1:46:47 PM",
-      "offsetSeconds": 4263.8,
+      "offsetSeconds": 2851.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3551,7 +3551,7 @@
     {
       "n": 393,
       "chiangMai": "1:46:52 PM",
-      "offsetSeconds": 4268.8,
+      "offsetSeconds": 2856.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3560,7 +3560,7 @@
     {
       "n": 394,
       "chiangMai": "1:46:53 PM",
-      "offsetSeconds": 4269.8,
+      "offsetSeconds": 2857.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3569,7 +3569,7 @@
     {
       "n": 395,
       "chiangMai": "1:46:57 PM",
-      "offsetSeconds": 4274.1,
+      "offsetSeconds": 2862.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3578,7 +3578,7 @@
     {
       "n": 396,
       "chiangMai": "1:46:59 PM",
-      "offsetSeconds": 4276.3,
+      "offsetSeconds": 2864.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3587,7 +3587,7 @@
     {
       "n": 397,
       "chiangMai": "1:47:05 PM",
-      "offsetSeconds": 4282.2,
+      "offsetSeconds": 2870.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3596,7 +3596,7 @@
     {
       "n": 398,
       "chiangMai": "1:47:54 PM",
-      "offsetSeconds": 4331.1,
+      "offsetSeconds": 2919.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3605,7 +3605,7 @@
     {
       "n": 399,
       "chiangMai": "2:00:46 PM",
-      "offsetSeconds": 5103.5,
+      "offsetSeconds": 3691.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3614,7 +3614,7 @@
     {
       "n": 400,
       "chiangMai": "2:01:28 PM",
-      "offsetSeconds": 5144.8,
+      "offsetSeconds": 3732.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3623,7 +3623,7 @@
     {
       "n": 401,
       "chiangMai": "2:01:29 PM",
-      "offsetSeconds": 5146.1,
+      "offsetSeconds": 3734.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3632,7 +3632,7 @@
     {
       "n": 402,
       "chiangMai": "2:01:31 PM",
-      "offsetSeconds": 5148.1,
+      "offsetSeconds": 3736.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3641,7 +3641,7 @@
     {
       "n": 403,
       "chiangMai": "2:01:37 PM",
-      "offsetSeconds": 5154.2,
+      "offsetSeconds": 3742.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3650,7 +3650,7 @@
     {
       "n": 404,
       "chiangMai": "2:01:44 PM",
-      "offsetSeconds": 5161.2,
+      "offsetSeconds": 3749.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3659,7 +3659,7 @@
     {
       "n": 405,
       "chiangMai": "2:01:54 PM",
-      "offsetSeconds": 5171.5,
+      "offsetSeconds": 3759.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3668,7 +3668,7 @@
     {
       "n": 406,
       "chiangMai": "2:02:12 PM",
-      "offsetSeconds": 5188.8,
+      "offsetSeconds": 3776.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3677,7 +3677,7 @@
     {
       "n": 407,
       "chiangMai": "2:02:22 PM",
-      "offsetSeconds": 5199.5,
+      "offsetSeconds": 3787.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3686,7 +3686,7 @@
     {
       "n": 408,
       "chiangMai": "2:02:25 PM",
-      "offsetSeconds": 5202.1,
+      "offsetSeconds": 3790.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3695,7 +3695,7 @@
     {
       "n": 409,
       "chiangMai": "2:02:35 PM",
-      "offsetSeconds": 5212.1,
+      "offsetSeconds": 3800.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3704,7 +3704,7 @@
     {
       "n": 410,
       "chiangMai": "2:02:41 PM",
-      "offsetSeconds": 5218.5,
+      "offsetSeconds": 3806.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3713,7 +3713,7 @@
     {
       "n": 411,
       "chiangMai": "2:02:48 PM",
-      "offsetSeconds": 5225.1,
+      "offsetSeconds": 3813.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3722,7 +3722,7 @@
     {
       "n": 412,
       "chiangMai": "2:02:55 PM",
-      "offsetSeconds": 5232.1,
+      "offsetSeconds": 3820.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3731,7 +3731,7 @@
     {
       "n": 413,
       "chiangMai": "2:03:01 PM",
-      "offsetSeconds": 5237.8,
+      "offsetSeconds": 3825.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3740,7 +3740,7 @@
     {
       "n": 414,
       "chiangMai": "2:05:03 PM",
-      "offsetSeconds": 5360.1,
+      "offsetSeconds": 3948.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3749,7 +3749,7 @@
     {
       "n": 415,
       "chiangMai": "2:05:05 PM",
-      "offsetSeconds": 5361.8,
+      "offsetSeconds": 3949.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3758,7 +3758,7 @@
     {
       "n": 416,
       "chiangMai": "2:05:05 PM",
-      "offsetSeconds": 5362.5,
+      "offsetSeconds": 3950.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3767,7 +3767,7 @@
     {
       "n": 417,
       "chiangMai": "2:05:05 PM",
-      "offsetSeconds": 5362.5,
+      "offsetSeconds": 3950.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3776,7 +3776,7 @@
     {
       "n": 418,
       "chiangMai": "2:05:08 PM",
-      "offsetSeconds": 5365.1,
+      "offsetSeconds": 3953.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3785,7 +3785,7 @@
     {
       "n": 419,
       "chiangMai": "2:05:16 PM",
-      "offsetSeconds": 5373.1,
+      "offsetSeconds": 3961.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3794,7 +3794,7 @@
     {
       "n": 420,
       "chiangMai": "2:05:19 PM",
-      "offsetSeconds": 5375.8,
+      "offsetSeconds": 3963.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3803,7 +3803,7 @@
     {
       "n": 421,
       "chiangMai": "2:05:28 PM",
-      "offsetSeconds": 5385.5,
+      "offsetSeconds": 3973.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3812,7 +3812,7 @@
     {
       "n": 422,
       "chiangMai": "2:05:42 PM",
-      "offsetSeconds": 5398.8,
+      "offsetSeconds": 3986.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3821,7 +3821,7 @@
     {
       "n": 423,
       "chiangMai": "2:05:43 PM",
-      "offsetSeconds": 5400.2,
+      "offsetSeconds": 3988.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3830,7 +3830,7 @@
     {
       "n": 424,
       "chiangMai": "2:05:48 PM",
-      "offsetSeconds": 5405.6,
+      "offsetSeconds": 3993.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3839,7 +3839,7 @@
     {
       "n": 425,
       "chiangMai": "2:05:53 PM",
-      "offsetSeconds": 5410.5,
+      "offsetSeconds": 3998.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3848,7 +3848,7 @@
     {
       "n": 426,
       "chiangMai": "2:11:24 PM",
-      "offsetSeconds": 5740.9,
+      "offsetSeconds": 4328.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3857,7 +3857,7 @@
     {
       "n": 427,
       "chiangMai": "2:11:30 PM",
-      "offsetSeconds": 5747.4,
+      "offsetSeconds": 4335.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3866,7 +3866,7 @@
     {
       "n": 428,
       "chiangMai": "2:11:35 PM",
-      "offsetSeconds": 5751.9,
+      "offsetSeconds": 4339.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3875,7 +3875,7 @@
     {
       "n": 429,
       "chiangMai": "2:11:35 PM",
-      "offsetSeconds": 5752.6,
+      "offsetSeconds": 4340.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3884,7 +3884,7 @@
     {
       "n": 430,
       "chiangMai": "2:11:42 PM",
-      "offsetSeconds": 5759.1,
+      "offsetSeconds": 4347.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3893,7 +3893,7 @@
     {
       "n": 431,
       "chiangMai": "2:11:44 PM",
-      "offsetSeconds": 5760.8,
+      "offsetSeconds": 4348.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3902,7 +3902,7 @@
     {
       "n": 432,
       "chiangMai": "2:11:50 PM",
-      "offsetSeconds": 5766.8,
+      "offsetSeconds": 4354.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3911,7 +3911,7 @@
     {
       "n": 433,
       "chiangMai": "2:11:50 PM",
-      "offsetSeconds": 5767.5,
+      "offsetSeconds": 4355.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3920,7 +3920,7 @@
     {
       "n": 434,
       "chiangMai": "2:11:54 PM",
-      "offsetSeconds": 5770.9,
+      "offsetSeconds": 4358.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3929,7 +3929,7 @@
     {
       "n": 435,
       "chiangMai": "2:12:02 PM",
-      "offsetSeconds": 5779.3,
+      "offsetSeconds": 4367.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3938,7 +3938,7 @@
     {
       "n": 436,
       "chiangMai": "2:12:05 PM",
-      "offsetSeconds": 5782.5,
+      "offsetSeconds": 4370.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3947,7 +3947,7 @@
     {
       "n": 437,
       "chiangMai": "2:12:07 PM",
-      "offsetSeconds": 5784.1,
+      "offsetSeconds": 4372.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3956,7 +3956,7 @@
     {
       "n": 438,
       "chiangMai": "2:12:09 PM",
-      "offsetSeconds": 5786.1,
+      "offsetSeconds": 4374.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3965,7 +3965,7 @@
     {
       "n": 439,
       "chiangMai": "2:12:13 PM",
-      "offsetSeconds": 5790.2,
+      "offsetSeconds": 4378.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3974,7 +3974,7 @@
     {
       "n": 440,
       "chiangMai": "2:13:38 PM",
-      "offsetSeconds": 5875.4,
+      "offsetSeconds": 4463.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3983,7 +3983,7 @@
     {
       "n": 441,
       "chiangMai": "2:13:40 PM",
-      "offsetSeconds": 5877.1,
+      "offsetSeconds": 4465.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -3992,7 +3992,7 @@
     {
       "n": 442,
       "chiangMai": "2:13:44 PM",
-      "offsetSeconds": 5881.1,
+      "offsetSeconds": 4469.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4001,7 +4001,7 @@
     {
       "n": 443,
       "chiangMai": "2:13:45 PM",
-      "offsetSeconds": 5881.8,
+      "offsetSeconds": 4469.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4010,7 +4010,7 @@
     {
       "n": 444,
       "chiangMai": "2:13:47 PM",
-      "offsetSeconds": 5883.7,
+      "offsetSeconds": 4471.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4019,7 +4019,7 @@
     {
       "n": 445,
       "chiangMai": "2:13:51 PM",
-      "offsetSeconds": 5887.8,
+      "offsetSeconds": 4475.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4028,7 +4028,7 @@
     {
       "n": 446,
       "chiangMai": "2:13:56 PM",
-      "offsetSeconds": 5893.2,
+      "offsetSeconds": 4481.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4037,7 +4037,7 @@
     {
       "n": 447,
       "chiangMai": "2:14:01 PM",
-      "offsetSeconds": 5898.1,
+      "offsetSeconds": 4486.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4046,7 +4046,7 @@
     {
       "n": 448,
       "chiangMai": "2:14:07 PM",
-      "offsetSeconds": 5904.5,
+      "offsetSeconds": 4492.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4055,7 +4055,7 @@
     {
       "n": 449,
       "chiangMai": "2:14:14 PM",
-      "offsetSeconds": 5911.5,
+      "offsetSeconds": 4499.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4064,7 +4064,7 @@
     {
       "n": 450,
       "chiangMai": "2:14:20 PM",
-      "offsetSeconds": 5917.3,
+      "offsetSeconds": 4505.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4073,7 +4073,7 @@
     {
       "n": 451,
       "chiangMai": "2:14:21 PM",
-      "offsetSeconds": 5918.5,
+      "offsetSeconds": 4506.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4082,7 +4082,7 @@
     {
       "n": 452,
       "chiangMai": "2:20:01 PM",
-      "offsetSeconds": 6258.5,
+      "offsetSeconds": 4846.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4091,7 +4091,7 @@
     {
       "n": 453,
       "chiangMai": "2:20:05 PM",
-      "offsetSeconds": 6261.8,
+      "offsetSeconds": 4849.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4100,7 +4100,7 @@
     {
       "n": 454,
       "chiangMai": "2:20:33 PM",
-      "offsetSeconds": 6290.1,
+      "offsetSeconds": 4878.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4109,7 +4109,7 @@
     {
       "n": 455,
       "chiangMai": "2:20:42 PM",
-      "offsetSeconds": 6299.2,
+      "offsetSeconds": 4887.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4118,7 +4118,7 @@
     {
       "n": 456,
       "chiangMai": "2:20:49 PM",
-      "offsetSeconds": 6305.8,
+      "offsetSeconds": 4893.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4127,7 +4127,7 @@
     {
       "n": 457,
       "chiangMai": "2:20:51 PM",
-      "offsetSeconds": 6307.7,
+      "offsetSeconds": 4895.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4136,7 +4136,7 @@
     {
       "n": 458,
       "chiangMai": "2:20:52 PM",
-      "offsetSeconds": 6309.1,
+      "offsetSeconds": 4897.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4145,7 +4145,7 @@
     {
       "n": 459,
       "chiangMai": "2:20:52 PM",
-      "offsetSeconds": 6309.5,
+      "offsetSeconds": 4897.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4154,7 +4154,7 @@
     {
       "n": 460,
       "chiangMai": "2:20:57 PM",
-      "offsetSeconds": 6314.1,
+      "offsetSeconds": 4902.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4163,7 +4163,7 @@
     {
       "n": 461,
       "chiangMai": "2:20:59 PM",
-      "offsetSeconds": 6315.8,
+      "offsetSeconds": 4903.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4172,7 +4172,7 @@
     {
       "n": 462,
       "chiangMai": "2:21:02 PM",
-      "offsetSeconds": 6318.8,
+      "offsetSeconds": 4906.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4181,7 +4181,7 @@
     {
       "n": 463,
       "chiangMai": "2:21:06 PM",
-      "offsetSeconds": 6322.8,
+      "offsetSeconds": 4910.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4190,7 +4190,7 @@
     {
       "n": 464,
       "chiangMai": "2:21:10 PM",
-      "offsetSeconds": 6326.8,
+      "offsetSeconds": 4914.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4199,7 +4199,7 @@
     {
       "n": 465,
       "chiangMai": "2:21:13 PM",
-      "offsetSeconds": 6330.1,
+      "offsetSeconds": 4918.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4208,7 +4208,7 @@
     {
       "n": 466,
       "chiangMai": "2:21:24 PM",
-      "offsetSeconds": 6341.5,
+      "offsetSeconds": 4929.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4217,7 +4217,7 @@
     {
       "n": 467,
       "chiangMai": "2:21:29 PM",
-      "offsetSeconds": 6345.7,
+      "offsetSeconds": 4933.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4226,7 +4226,7 @@
     {
       "n": 468,
       "chiangMai": "2:21:35 PM",
-      "offsetSeconds": 6352.1,
+      "offsetSeconds": 4940.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4235,7 +4235,7 @@
     {
       "n": 469,
       "chiangMai": "2:21:37 PM",
-      "offsetSeconds": 6354.1,
+      "offsetSeconds": 4942.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4244,7 +4244,7 @@
     {
       "n": 470,
       "chiangMai": "2:21:38 PM",
-      "offsetSeconds": 6355.5,
+      "offsetSeconds": 4943.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4253,7 +4253,7 @@
     {
       "n": 471,
       "chiangMai": "2:21:44 PM",
-      "offsetSeconds": 6361.1,
+      "offsetSeconds": 4949.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4262,7 +4262,7 @@
     {
       "n": 472,
       "chiangMai": "2:21:47 PM",
-      "offsetSeconds": 6363.8,
+      "offsetSeconds": 4951.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4271,7 +4271,7 @@
     {
       "n": 473,
       "chiangMai": "2:21:49 PM",
-      "offsetSeconds": 6365.8,
+      "offsetSeconds": 4953.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4280,7 +4280,7 @@
     {
       "n": 474,
       "chiangMai": "2:21:49 PM",
-      "offsetSeconds": 6366.5,
+      "offsetSeconds": 4954.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4289,7 +4289,7 @@
     {
       "n": 475,
       "chiangMai": "2:22:04 PM",
-      "offsetSeconds": 6381.5,
+      "offsetSeconds": 4969.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4298,7 +4298,7 @@
     {
       "n": 476,
       "chiangMai": "2:22:08 PM",
-      "offsetSeconds": 6385.5,
+      "offsetSeconds": 4973.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4307,7 +4307,7 @@
     {
       "n": 477,
       "chiangMai": "2:22:56 PM",
-      "offsetSeconds": 6432.8,
+      "offsetSeconds": 5020.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4316,7 +4316,7 @@
     {
       "n": 478,
       "chiangMai": "2:22:59 PM",
-      "offsetSeconds": 6436.5,
+      "offsetSeconds": 5024.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4325,7 +4325,7 @@
     {
       "n": 479,
       "chiangMai": "2:23:02 PM",
-      "offsetSeconds": 6439.2,
+      "offsetSeconds": 5027.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4334,7 +4334,7 @@
     {
       "n": 480,
       "chiangMai": "2:23:06 PM",
-      "offsetSeconds": 6442.8,
+      "offsetSeconds": 5030.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4343,7 +4343,7 @@
     {
       "n": 481,
       "chiangMai": "2:23:15 PM",
-      "offsetSeconds": 6452.4,
+      "offsetSeconds": 5040.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4352,7 +4352,7 @@
     {
       "n": 482,
       "chiangMai": "2:23:17 PM",
-      "offsetSeconds": 6454.5,
+      "offsetSeconds": 5042.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4361,7 +4361,7 @@
     {
       "n": 483,
       "chiangMai": "2:23:19 PM",
-      "offsetSeconds": 6455.8,
+      "offsetSeconds": 5043.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4370,7 +4370,7 @@
     {
       "n": 484,
       "chiangMai": "2:23:23 PM",
-      "offsetSeconds": 6460.5,
+      "offsetSeconds": 5048.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4379,7 +4379,7 @@
     {
       "n": 485,
       "chiangMai": "2:23:27 PM",
-      "offsetSeconds": 6464.1,
+      "offsetSeconds": 5052.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4388,7 +4388,7 @@
     {
       "n": 486,
       "chiangMai": "2:23:39 PM",
-      "offsetSeconds": 6476.1,
+      "offsetSeconds": 5064.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4397,7 +4397,7 @@
     {
       "n": 487,
       "chiangMai": "2:23:41 PM",
-      "offsetSeconds": 6477.8,
+      "offsetSeconds": 5065.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4406,7 +4406,7 @@
     {
       "n": 488,
       "chiangMai": "2:23:49 PM",
-      "offsetSeconds": 6486.1,
+      "offsetSeconds": 5074.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4415,7 +4415,7 @@
     {
       "n": 489,
       "chiangMai": "2:23:52 PM",
-      "offsetSeconds": 6489.5,
+      "offsetSeconds": 5077.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4424,7 +4424,7 @@
     {
       "n": 490,
       "chiangMai": "2:23:56 PM",
-      "offsetSeconds": 6493.5,
+      "offsetSeconds": 5081.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4433,7 +4433,7 @@
     {
       "n": 491,
       "chiangMai": "2:23:57 PM",
-      "offsetSeconds": 6494.3,
+      "offsetSeconds": 5082.2,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4442,7 +4442,7 @@
     {
       "n": 492,
       "chiangMai": "2:24:00 PM",
-      "offsetSeconds": 6497.1,
+      "offsetSeconds": 5085.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4451,7 +4451,7 @@
     {
       "n": 493,
       "chiangMai": "2:25:05 PM",
-      "offsetSeconds": 6562.4,
+      "offsetSeconds": 5150.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4460,7 +4460,7 @@
     {
       "n": 494,
       "chiangMai": "2:25:08 PM",
-      "offsetSeconds": 6564.8,
+      "offsetSeconds": 5152.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4469,7 +4469,7 @@
     {
       "n": 495,
       "chiangMai": "2:25:08 PM",
-      "offsetSeconds": 6565.5,
+      "offsetSeconds": 5153.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4478,7 +4478,7 @@
     {
       "n": 496,
       "chiangMai": "2:25:13 PM",
-      "offsetSeconds": 6569.8,
+      "offsetSeconds": 5157.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4487,7 +4487,7 @@
     {
       "n": 497,
       "chiangMai": "2:25:13 PM",
-      "offsetSeconds": 6570.5,
+      "offsetSeconds": 5158.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4496,7 +4496,7 @@
     {
       "n": 498,
       "chiangMai": "2:35:27 PM",
-      "offsetSeconds": 7183.8,
+      "offsetSeconds": 5771.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4505,7 +4505,7 @@
     {
       "n": 499,
       "chiangMai": "2:35:29 PM",
-      "offsetSeconds": 7185.8,
+      "offsetSeconds": 5773.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4514,7 +4514,7 @@
     {
       "n": 500,
       "chiangMai": "2:35:38 PM",
-      "offsetSeconds": 7194.8,
+      "offsetSeconds": 5782.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4523,7 +4523,7 @@
     {
       "n": 501,
       "chiangMai": "2:36:41 PM",
-      "offsetSeconds": 7257.9,
+      "offsetSeconds": 5845.8,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4532,7 +4532,7 @@
     {
       "n": 502,
       "chiangMai": "2:36:42 PM",
-      "offsetSeconds": 7259.1,
+      "offsetSeconds": 5847.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4541,7 +4541,7 @@
     {
       "n": 503,
       "chiangMai": "2:36:45 PM",
-      "offsetSeconds": 7262.1,
+      "offsetSeconds": 5850.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4550,7 +4550,7 @@
     {
       "n": 504,
       "chiangMai": "2:36:53 PM",
-      "offsetSeconds": 7269.8,
+      "offsetSeconds": 5857.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4559,7 +4559,7 @@
     {
       "n": 505,
       "chiangMai": "2:36:58 PM",
-      "offsetSeconds": 7275.1,
+      "offsetSeconds": 5863.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4568,7 +4568,7 @@
     {
       "n": 506,
       "chiangMai": "2:37:02 PM",
-      "offsetSeconds": 7278.8,
+      "offsetSeconds": 5866.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4577,7 +4577,7 @@
     {
       "n": 507,
       "chiangMai": "2:37:04 PM",
-      "offsetSeconds": 7281.5,
+      "offsetSeconds": 5869.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4586,7 +4586,7 @@
     {
       "n": 508,
       "chiangMai": "2:37:12 PM",
-      "offsetSeconds": 7289.5,
+      "offsetSeconds": 5877.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4595,7 +4595,7 @@
     {
       "n": 509,
       "chiangMai": "2:37:14 PM",
-      "offsetSeconds": 7291.1,
+      "offsetSeconds": 5879.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4604,7 +4604,7 @@
     {
       "n": 510,
       "chiangMai": "2:37:15 PM",
-      "offsetSeconds": 7292.5,
+      "offsetSeconds": 5880.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4613,7 +4613,7 @@
     {
       "n": 511,
       "chiangMai": "2:37:22 PM",
-      "offsetSeconds": 7299.5,
+      "offsetSeconds": 5887.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4622,7 +4622,7 @@
     {
       "n": 512,
       "chiangMai": "2:37:24 PM",
-      "offsetSeconds": 7301.5,
+      "offsetSeconds": 5889.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4631,7 +4631,7 @@
     {
       "n": 513,
       "chiangMai": "2:37:26 PM",
-      "offsetSeconds": 7303.5,
+      "offsetSeconds": 5891.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4640,7 +4640,7 @@
     {
       "n": 514,
       "chiangMai": "2:37:27 PM",
-      "offsetSeconds": 7304.2,
+      "offsetSeconds": 5892.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4649,7 +4649,7 @@
     {
       "n": 515,
       "chiangMai": "2:37:34 PM",
-      "offsetSeconds": 7311.5,
+      "offsetSeconds": 5899.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4658,7 +4658,7 @@
     {
       "n": 516,
       "chiangMai": "2:37:40 PM",
-      "offsetSeconds": 7317.5,
+      "offsetSeconds": 5905.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4667,7 +4667,7 @@
     {
       "n": 517,
       "chiangMai": "2:37:41 PM",
-      "offsetSeconds": 7318.2,
+      "offsetSeconds": 5906.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4676,7 +4676,7 @@
     {
       "n": 518,
       "chiangMai": "2:37:43 PM",
-      "offsetSeconds": 7320.1,
+      "offsetSeconds": 5908.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4685,7 +4685,7 @@
     {
       "n": 519,
       "chiangMai": "2:37:45 PM",
-      "offsetSeconds": 7321.8,
+      "offsetSeconds": 5909.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4694,7 +4694,7 @@
     {
       "n": 520,
       "chiangMai": "2:37:50 PM",
-      "offsetSeconds": 7327.1,
+      "offsetSeconds": 5915.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4703,7 +4703,7 @@
     {
       "n": 521,
       "chiangMai": "2:38:20 PM",
-      "offsetSeconds": 7357.1,
+      "offsetSeconds": 5945.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4712,7 +4712,7 @@
     {
       "n": 522,
       "chiangMai": "2:38:23 PM",
-      "offsetSeconds": 7360.3,
+      "offsetSeconds": 5948.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4721,7 +4721,7 @@
     {
       "n": 523,
       "chiangMai": "2:38:23 PM",
-      "offsetSeconds": 7360.5,
+      "offsetSeconds": 5948.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4730,7 +4730,7 @@
     {
       "n": 524,
       "chiangMai": "2:38:30 PM",
-      "offsetSeconds": 7366.8,
+      "offsetSeconds": 5954.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4739,7 +4739,7 @@
     {
       "n": 525,
       "chiangMai": "2:38:34 PM",
-      "offsetSeconds": 7371.1,
+      "offsetSeconds": 5959.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4748,7 +4748,7 @@
     {
       "n": 526,
       "chiangMai": "2:38:36 PM",
-      "offsetSeconds": 7373.1,
+      "offsetSeconds": 5961.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4757,7 +4757,7 @@
     {
       "n": 527,
       "chiangMai": "2:38:37 PM",
-      "offsetSeconds": 7374.5,
+      "offsetSeconds": 5962.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4766,7 +4766,7 @@
     {
       "n": 528,
       "chiangMai": "2:38:43 PM",
-      "offsetSeconds": 7379.8,
+      "offsetSeconds": 5967.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4775,7 +4775,7 @@
     {
       "n": 529,
       "chiangMai": "2:38:54 PM",
-      "offsetSeconds": 7391.1,
+      "offsetSeconds": 5979.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4784,7 +4784,7 @@
     {
       "n": 530,
       "chiangMai": "2:38:57 PM",
-      "offsetSeconds": 7393.8,
+      "offsetSeconds": 5981.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4793,7 +4793,7 @@
     {
       "n": 531,
       "chiangMai": "2:38:59 PM",
-      "offsetSeconds": 7396.5,
+      "offsetSeconds": 5984.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4802,7 +4802,7 @@
     {
       "n": 532,
       "chiangMai": "2:39:10 PM",
-      "offsetSeconds": 7407.1,
+      "offsetSeconds": 5995.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4811,7 +4811,7 @@
     {
       "n": 533,
       "chiangMai": "2:39:16 PM",
-      "offsetSeconds": 7413.5,
+      "offsetSeconds": 6001.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4820,7 +4820,7 @@
     {
       "n": 534,
       "chiangMai": "2:39:19 PM",
-      "offsetSeconds": 7415.8,
+      "offsetSeconds": 6003.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4829,7 +4829,7 @@
     {
       "n": 535,
       "chiangMai": "2:49:45 PM",
-      "offsetSeconds": 8042.5,
+      "offsetSeconds": 6630.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4838,7 +4838,7 @@
     {
       "n": 536,
       "chiangMai": "2:49:50 PM",
-      "offsetSeconds": 8046.8,
+      "offsetSeconds": 6634.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4847,7 +4847,7 @@
     {
       "n": 537,
       "chiangMai": "2:49:51 PM",
-      "offsetSeconds": 8048.1,
+      "offsetSeconds": 6636.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4856,7 +4856,7 @@
     {
       "n": 538,
       "chiangMai": "2:50:00 PM",
-      "offsetSeconds": 8056.8,
+      "offsetSeconds": 6644.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4865,7 +4865,7 @@
     {
       "n": 539,
       "chiangMai": "2:50:00 PM",
-      "offsetSeconds": 8057.5,
+      "offsetSeconds": 6645.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4874,7 +4874,7 @@
     {
       "n": 540,
       "chiangMai": "2:50:07 PM",
-      "offsetSeconds": 8063.8,
+      "offsetSeconds": 6651.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4883,7 +4883,7 @@
     {
       "n": 541,
       "chiangMai": "2:51:52 PM",
-      "offsetSeconds": 8168.8,
+      "offsetSeconds": 6756.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4892,7 +4892,7 @@
     {
       "n": 542,
       "chiangMai": "2:52:09 PM",
-      "offsetSeconds": 8186.1,
+      "offsetSeconds": 6774.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4901,7 +4901,7 @@
     {
       "n": 543,
       "chiangMai": "2:52:16 PM",
-      "offsetSeconds": 8193.1,
+      "offsetSeconds": 6781.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4910,7 +4910,7 @@
     {
       "n": 544,
       "chiangMai": "2:52:19 PM",
-      "offsetSeconds": 8196.5,
+      "offsetSeconds": 6784.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4919,7 +4919,7 @@
     {
       "n": 545,
       "chiangMai": "2:52:21 PM",
-      "offsetSeconds": 8198.2,
+      "offsetSeconds": 6786.1,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4928,7 +4928,7 @@
     {
       "n": 546,
       "chiangMai": "2:52:24 PM",
-      "offsetSeconds": 8201.1,
+      "offsetSeconds": 6789.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4937,7 +4937,7 @@
     {
       "n": 547,
       "chiangMai": "2:52:26 PM",
-      "offsetSeconds": 8203.5,
+      "offsetSeconds": 6791.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4946,7 +4946,7 @@
     {
       "n": 548,
       "chiangMai": "2:52:32 PM",
-      "offsetSeconds": 8208.8,
+      "offsetSeconds": 6796.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4955,7 +4955,7 @@
     {
       "n": 549,
       "chiangMai": "2:52:38 PM",
-      "offsetSeconds": 8215.5,
+      "offsetSeconds": 6803.3,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4964,7 +4964,7 @@
     {
       "n": 550,
       "chiangMai": "2:52:48 PM",
-      "offsetSeconds": 8225.2,
+      "offsetSeconds": 6813.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4973,7 +4973,7 @@
     {
       "n": 551,
       "chiangMai": "2:52:53 PM",
-      "offsetSeconds": 8230.1,
+      "offsetSeconds": 6818.0,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4982,7 +4982,7 @@
     {
       "n": 552,
       "chiangMai": "2:52:55 PM",
-      "offsetSeconds": 8231.8,
+      "offsetSeconds": 6819.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -4991,7 +4991,7 @@
     {
       "n": 553,
       "chiangMai": "2:53:00 PM",
-      "offsetSeconds": 8236.8,
+      "offsetSeconds": 6824.6,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -5000,7 +5000,7 @@
     {
       "n": 554,
       "chiangMai": "2:53:03 PM",
-      "offsetSeconds": 8239.8,
+      "offsetSeconds": 6827.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -5009,7 +5009,7 @@
     {
       "n": 555,
       "chiangMai": "2:53:05 PM",
-      "offsetSeconds": 8242.5,
+      "offsetSeconds": 6830.4,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -5018,7 +5018,7 @@
     {
       "n": 556,
       "chiangMai": "2:53:06 PM",
-      "offsetSeconds": 8243.0,
+      "offsetSeconds": 6830.9,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -5027,7 +5027,7 @@
     {
       "n": 557,
       "chiangMai": "2:53:15 PM",
-      "offsetSeconds": 8251.8,
+      "offsetSeconds": 6839.7,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,
@@ -5036,7 +5036,7 @@
     {
       "n": 558,
       "chiangMai": "2:53:25 PM",
-      "offsetSeconds": 8262.6,
+      "offsetSeconds": 6850.5,
       "speaker": "Shaka",
       "kind": "human",
       "via": null,

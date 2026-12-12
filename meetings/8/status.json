@@ -1,0 +1,76 @@
+{
+  "schema": "oso-dao-proposal-meeting-v1",
+  "meeting": 8,
+  "title": "Open Source Orchestra DAO Meet #8",
+  "circle": "Open hang with Griff",
+  "startedAt": "2026-12-11T16:11:00Z",
+  "filmStartsAbout": "2026-12-11T16:20:00Z",
+  "chiangMaiStart": "2026-12-11T23:11:00+07:00",
+  "pacificStart": "2026-12-11T08:11:00-08:00",
+  "hostedFrom": "Chiang Mai (host); guests joined online",
+  "publicRecapStatus": "published",
+  "daoStatus": "proposal and public community ledger; not on-chain or adopted",
+  "decisions": "no final governance, treasury, membership, token or funding decision claimed; a DAO experiment with the orchestra was floated as an idea",
+  "participants": {
+    "host": "Shaka",
+    "guests": [
+      "Griff",
+      "Pawan"
+    ],
+    "machines": [
+      "Groka (Shaka's AI agent, in the meeting chat; a machine, labelled as a machine)",
+      "OSO (Shaka's AI agent, took notes; a machine)"
+    ],
+    "naming": "first names only; no surnames",
+    "rolesStated": {
+      "Shaka": "host and steward, speaking from Chiang Mai",
+      "Griff": "guest, spoke about Giveth and the DAO Security Fund",
+      "Pawan": "guest, DJ, joined for the first part"
+    }
+  },
+  "recordingConsent": {
+    "status": "confirmed",
+    "reportedBy": "Shaka",
+    "reportedAt": "2026-12-12",
+    "scope": "Shaka reported on 12 December 2026 that everyone consented to the public video and transcript; a takedown request always wins"
+  },
+  "recording": {
+    "status": "published_with_consent",
+    "durationSeconds": 2031.33,
+    "durationLabel": "33:51",
+    "rawVideo": {
+      "hostedOnThisSite": false,
+      "bytes": 304744081,
+      "format": "Google Meet original MP4, held in the host's private Drive",
+      "status": "kept private; a 720p remux is public"
+    },
+    "publicTranscript": "/meetings/8/transcript/",
+    "transcriptFormats": [
+      "/meetings/8/transcript/transcript.txt",
+      "/meetings/8/transcript/transcript.vtt",
+      "/meetings/8/transcript/transcript.json"
+    ],
+    "transcription": "faster-whisper (small model, CPU) on the ʻohana's own machine from the consented recording; 150 lines, 3109 words; wording may be imperfect; speaker labels not assigned",
+    "redactions": "surnames removed; private meeting links removed",
+    "publicNotes": "/meetings/8/notes/",
+    "publicVideo": {
+      "status": "published",
+      "note": "720p H.264 public copy on Cloudflare R2, byte-range streaming; the original recording remains private. Bytes and SHA-256 verified before this entry was written.",
+      "url": "https://theater.opensourceorchestra.org/oso-dao-meet-8-2026-12-11-720p.mp4",
+      "host": "Cloudflare R2 · theater.opensourceorchestra.org",
+      "bytes": 304744087,
+      "sha256": "e9d9c4dd5741fb7c8495ff7b4cc0d03b574ba4c8c7c62acb2e44e52a19d5ee6",
+      "durationSeconds": 2031.33,
+      "mirror": null,
+      "mirrorNote": "archive.org mirror pending (no archive.org credentials on the publishing machine)"
+    },
+    "publicAudio": null
+  },
+  "privateMeetLinks": null,
+  "next": "further open meets; join via https://opensourceorchestra.org/join/",
+  "takedown": "https://opensourceorchestra.org/takedown/",
+  "licenses": {
+    "content": "CC BY-SA 4.0",
+    "code": "GPL-3.0"
+  }
+}

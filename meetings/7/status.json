@@ -40,12 +40,15 @@
     "scope": "Shaka reported on 12 December 2026 that everyone consented to the public video and transcript; a takedown request always wins"
   },
   "recording": {
-    "status": "published_transcript_only",
+    "status": "published_with_consent",
+    "durationSeconds": 6845.46,
+    "durationLabel": "1:54:05",
+    "filmStartsAbout": "2026-12-06T12:59:15+07:00",
     "rawVideo": {
       "hostedOnThisSite": false,
       "bytes": 1406771369,
-      "format": "Google Meet original MP4, held in the host's private Drive (not shared, not made public)",
-      "status": "kept private; a public 720p encode for theater.opensourceorchestra.org is not yet published"
+      "format": "Google Meet original MP4, held in the host's private Drive",
+      "status": "kept private; a compact 720p copy is public"
     },
     "publicTranscript": "/meetings/7/transcript/",
     "transcriptFormats": [
@@ -57,9 +60,15 @@
     "redactions": "surnames and private meeting links removed",
     "publicNotes": "/meetings/7/notes/",
     "publicVideo": {
-      "status": "pending",
-      "note": "film not published yet; waiting on the original recording to be shared with the publisher and encoded to 720p",
-      "url": null
+      "status": "published",
+      "note": "compact 720p H.264 public copy on Cloudflare R2 (re-encoded to fit the host upload limit), byte-range streaming; the original recording remains private. The film begins about 12:59 PM Chiang Mai; transcript lines before that were captured live before recording began. Bytes and SHA-256 verified before this entry was written.",
+      "url": "https://theater.opensourceorchestra.org/oso-dao-meet-7-2026-12-06-720p.mp4",
+      "host": "Cloudflare R2 · theater.opensourceorchestra.org",
+      "bytes": 293864463,
+      "sha256": "0c5101028cb3c5407cb55cc4c57ac4ee24ae477c84abc0c1ad5241b7d5ea9ad0",
+      "durationSeconds": 6845.46,
+      "mirror": null,
+      "mirrorNote": "archive.org mirror pending (no archive.org credentials on the publishing machine)"
     },
     "publicAudio": null
   },

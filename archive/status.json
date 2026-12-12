@@ -213,10 +213,26 @@
         "reportedAt": "2026-12-12"
       },
       "publicRecap": "/meetings/7/",
-      "publicVideo": null,
-      "videoStatus": "pending",
+      "publicVideo": "https://theater.opensourceorchestra.org/oso-dao-meet-7-2026-12-06-720p.mp4",
+      "videoStatus": "published",
       "publicTranscript": "/meetings/7/transcript/",
       "captions": "/meetings/7/transcript/transcript.vtt",
+      "audio": null,
+      "mirror": null,
+      "channel": null
+    },
+    "8": {
+      "status": "published_with_consent",
+      "recordingConsent": {
+        "status": "confirmed",
+        "reportedBy": "Shaka",
+        "reportedAt": "2026-12-12"
+      },
+      "publicRecap": "/meetings/8/",
+      "publicVideo": "https://theater.opensourceorchestra.org/oso-dao-meet-8-2026-12-11-720p.mp4",
+      "videoStatus": "published",
+      "publicTranscript": "/meetings/8/transcript/",
+      "captions": "/meetings/8/transcript/transcript.vtt",
       "audio": null,
       "mirror": null,
       "channel": null
