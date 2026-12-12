@@ -1,0 +1,74 @@
+{
+  "schema": "oso-dao-proposal-meeting-v1",
+  "meeting": 8,
+  "title": "Open Source Orchestra DAO Meet #8",
+  "circle": "Eighth circle · music sanctuary at the Zuzalu Library",
+  "startedAt": "2026-12-06T05:35:43Z",
+  "endedAt": "2026-12-06T07:53:25Z",
+  "chiangMaiStart": "2026-12-06T12:35:43+07:00",
+  "pacificStart": "2026-12-05T21:35:43-08:00",
+  "hostedFrom": "Zuzalu Library, Chiang Mai (host, with Michael and Tom); Sonya joined online",
+  "publicRecapStatus": "published",
+  "daoStatus": "proposal and public community ledger; not on-chain or adopted",
+  "decisions": "no final governance, treasury, membership, token or funding decision claimed; equal splits among artists, member voting and a Devcon funding example were described as proposals; sharing songs before the open hour was a suggestion",
+  "participants": {
+    "host": "Shaka",
+    "guests": [
+      "Sonya"
+    ],
+    "inRoom": [
+      "Michael",
+      "Tom"
+    ],
+    "machines": [
+      "Groka (Shaka's AI agent, took the live transcript; a machine, labelled as a machine)",
+      "PITa (Shaka's AI agent, listening)",
+      "OSO (Shaka's AI agent, listening)"
+    ],
+    "naming": "first names only, as addressed in the meeting; no surnames",
+    "rolesStated": {
+      "Shaka": "host and steward, at the Zuzalu Library in Chiang Mai",
+      "Sonya": "guest, joined online and sang an original",
+      "Michael": "in the library, jamming; named by Shaka",
+      "Tom": "in the library, jamming; named by Shaka"
+    }
+  },
+  "recordingConsent": {
+    "status": "confirmed",
+    "reportedBy": "Shaka",
+    "reportedAt": "2026-12-12",
+    "scope": "Shaka reported on 12 December 2026 that everyone consented to the public video and transcript; a takedown request always wins"
+  },
+  "recording": {
+    "status": "published_transcript_only",
+    "rawVideo": {
+      "hostedOnThisSite": false,
+      "bytes": 1406771369,
+      "format": "Google Meet original MP4, held in the host's private Drive (not shared, not made public)",
+      "status": "kept private; a public 720p encode for theater.opensourceorchestra.org is not yet published"
+    },
+    "publicTranscript": "/meetings/8/transcript/",
+    "transcriptFormats": [
+      "/meetings/8/transcript/transcript.txt",
+      "/meetings/8/transcript/transcript.vtt",
+      "/meetings/8/transcript/transcript.json"
+    ],
+    "transcription": "machine transcription of the live meeting by Groka (an AI agent); 558 lines, 2671 words; wording may be imperfect and music becomes fragments; speaker labels are display names with surnames removed",
+    "redactions": "surnames and private meeting links removed",
+    "publicNotes": "/meetings/8/notes/",
+    "publicVideo": {
+      "status": "pending",
+      "note": "film not published yet; waiting on the original recording to be shared with the publisher and encoded to 720p",
+      "url": null
+    },
+    "publicAudio": null
+  },
+  "editorialNote": "Near the end Shaka says 'meeting number seven'; the calendar and this page number the meeting 8.",
+  "privateMeetLinks": null,
+  "next": "further open meets; join via https://opensourceorchestra.org/join/",
+  "takedown": "https://opensourceorchestra.org/takedown/",
+  "licenses": {
+    "content": "CC BY-SA 4.0",
+    "code": "GPL-3.0"
+  }
+}
