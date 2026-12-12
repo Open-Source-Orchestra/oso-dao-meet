@@ -205,18 +205,18 @@
       "mirror": "https://archive.org/details/oso-dao-meet-5-2026-11-20",
       "channel": 6
     },
-    "8": {
+    "7": {
       "status": "published_with_consent",
       "recordingConsent": {
         "status": "confirmed",
         "reportedBy": "Shaka",
         "reportedAt": "2026-12-12"
       },
-      "publicRecap": "/meetings/8/",
+      "publicRecap": "/meetings/7/",
       "publicVideo": null,
       "videoStatus": "pending",
-      "publicTranscript": "/meetings/8/transcript/",
-      "captions": "/meetings/8/transcript/transcript.vtt",
+      "publicTranscript": "/meetings/7/transcript/",
+      "captions": "/meetings/7/transcript/transcript.vtt",
       "audio": null,
       "mirror": null,
       "channel": null

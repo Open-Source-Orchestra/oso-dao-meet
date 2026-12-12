@@ -1,7 +1,7 @@
 {
   "schema": "oso-dao-proposal-meeting-v1",
-  "meeting": 8,
-  "title": "Open Source Orchestra DAO Meet #8",
+  "meeting": 7,
+  "title": "Open Source Orchestra DAO Meet #7",
   "circle": "Eighth circle · music sanctuary at the Zuzalu Library",
   "startedAt": "2026-12-06T05:35:43Z",
   "endedAt": "2026-12-06T07:53:25Z",
@@ -47,15 +47,15 @@
       "format": "Google Meet original MP4, held in the host's private Drive (not shared, not made public)",
       "status": "kept private; a public 720p encode for theater.opensourceorchestra.org is not yet published"
     },
-    "publicTranscript": "/meetings/8/transcript/",
+    "publicTranscript": "/meetings/7/transcript/",
     "transcriptFormats": [
-      "/meetings/8/transcript/transcript.txt",
-      "/meetings/8/transcript/transcript.vtt",
-      "/meetings/8/transcript/transcript.json"
+      "/meetings/7/transcript/transcript.txt",
+      "/meetings/7/transcript/transcript.vtt",
+      "/meetings/7/transcript/transcript.json"
     ],
     "transcription": "machine transcription of the live meeting by Groka (an AI agent); 558 lines, 2671 words; wording may be imperfect and music becomes fragments; speaker labels are display names with surnames removed",
     "redactions": "surnames and private meeting links removed",
-    "publicNotes": "/meetings/8/notes/",
+    "publicNotes": "/meetings/7/notes/",
     "publicVideo": {
       "status": "pending",
       "note": "film not published yet; waiting on the original recording to be shared with the publisher and encoded to 720p",
@@ -63,7 +63,6 @@
     },
     "publicAudio": null
   },
-  "editorialNote": "Near the end Shaka says 'meeting number seven'; the calendar and this page number the meeting 8.",
   "privateMeetLinks": null,
   "next": "further open meets; join via https://opensourceorchestra.org/join/",
   "takedown": "https://opensourceorchestra.org/takedown/",
